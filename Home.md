@@ -18,4 +18,4 @@ We strongly recommend using CKAN for installation, but if you insist on doing it
 4. Install all of the above to your GameData directory.
 
 ##Adding a RealPlume to your engine
-It's quite simple, by design.  See this wiki page for a detailed guide on how it's done.
+It's quite simple, by design.  [See this wiki page for a detailed guide on how it's done.](https://github.com/KSP-RO/RealPlume/wiki/Adding-a-Plume-to-an-Engine)
