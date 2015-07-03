@@ -14,7 +14,7 @@ This will replace the in-game title of the engine with the title used in the par
 ###Step 2 - Select a Prefabbed Plume
 In general, you should select a plume based on the fuel your engine uses, and the atmospheric condition in which the engine is to be used.  For our example, we're going to configure the LR-79 (Which uses the stock MainSail part as a basis).  It's a first-stage engine, and the particular config we'll be working with uses Kerosene and Liquid Oxygen, so we'll be using the **Kerolox-Lower** prefab config.
 
-[Have a look at this page for the currently available prefab plumes.](https://github.com/KSP-RO/RealismOverhaul/wiki/PreFabbed-Plumes-and-Screenshots)
+[Have a look at this page for the currently available prefab plumes.](https://github.com/KSP-RO/RealPlume/wiki/PreFabbed-Plumes-and-Screenshots)
 
 ###Step 3 - Add the Plume to the Part
 This part is pretty easy.  Add a config to the `GameData/RealismOverhaul/SmokeScreen_EffectCfgs/` directory (preferrably in a sub-directory named after the mod you're working with).  Here's what we're adding for the LR-79 - contained in `liquidengine1-2.cfg` (retarget for your part name instead of liquidEngine1-2, and mention what the engine actually is, as shown):
