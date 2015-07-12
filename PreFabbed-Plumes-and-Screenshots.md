@@ -1,117 +1,78 @@
 #PreFabbed Plumes and Screenshots  
 This page contains a list of the currently available plumes, by the name to call out in your part config.    
 ###List of Prefabs  
+* Alcolox-Lower-A6
+* Ammonialox
 * Hydrogen-NTR  
 * Hydrolox-Lower  
-* Hydrolox-Upper  
+* Hydrolox-Upper
+* Hydynelox-A7
+* Hypergolic-Apollo-SM
 * Hypergolic-Lower  
 * Hypergolic-Upper  
 * Hypergolic-OMS-Red  
-* Hypergolic-OMS-White  
-* Kerolox-Lower  
-* Kerolox-Upper  
+* Hypergolic-OMS-White
+* Hypergolic-Vernier
+* Ion-Argon-Gridded
+* Ion-Krypton-Gridded
+* Ion-Krypton-Hall
+* Ion-Xenon-Gridded
+* Ion-Xenon-Hall
+* Kerolox-Lower 
+* Kerolox-Lower-F1 
+* Kerolox-Upper
+* Kerolox-Vernier
 * Solid-Lower  
 * Solid-Upper  
 * Solid-Sepmotor  
-* Solid-Vacuum  
+* Solid-Vacuum
+* Turbofan
+* Turbojet
   
 ###Screenshots and Configs  
+* Alcolox-Lower-A6
+
+```
+    PLUME
+    {
+        name = Alcolox-Lower-A6
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,5.5
+        fixedScale = 0.9
+        energy = 1
+        speed = 1
+    }
+    @MODULE[ModuleEngines*]
+    {
+        @name = ModuleEnginesFX
+        %powerEffectName = Alcolox-Lower-A6
+    }
+```
+* Ammonialox
 * Hydrogen-NTR  
-  
-        PLUME  
-        {  
-            name = Hydrogen-NTR  
-            transformName = thrustTransform  
-            localRotation = 0,0,0  
-            localPosition = 0,0,0.7  
-            fixedScale = 1  
-            energy = 1  
-            speed = 1  
-        }  
-  
 * Hydrolox-Lower  
-  
-* Hydrolox-Upper  
-  
-        PLUME  
-        {  
-            name = Hydrolox-Upper  
-            transformName = thrustTransform  
-            localRotation = 0,0,0  
-            localPosition = 0,0,1  
-            fixedScale = 0.8  
-            energy = 1.2  
-            speed = 1  
-        }  
-  
+* Hydrolox-Upper
+* Hydynelox-A7
+* Hypergolic-Apollo-SM
 * Hypergolic-Lower  
 * Hypergolic-Upper  
 * Hypergolic-OMS-Red  
-* Hypergolic-OMS-White  
-  
-        PLUME  
-        {  
-            name = Hypergolic-OMS-White  
-            transformName = thrustTransform  
-            localRotation = 0,0,0  
-            localPosition = 0,0,-0.3  
-            fixedScale = 2  
-            energy = 1.5  
-            speed = 1.5  
-        }  
-  
-* Kerolox-Lower    
-  
-        PLUME  
-        {  
-            name = Kerolox-Lower  
-            transformName = thrustTransform  
-            localRotation = 0,0,0  
-            localPosition = 0,0,0.35  
-            fixedScale = 1.15  
-            energy = 1  
-            speed = 1  
-        }  
-  
-* Kerolox-Upper    
-  
-        PLUME  
-        {  
-            name = Kerolox-Upper  
-            transformName = thrustTransform  
-            localRotation = 0,0,0  
-            localPosition = 0,0,0.3  
-            fixedScale = 0.7  
-            energy = 1  
-            speed = 1  
-        }  
-  
-* Solid-Lower    
-    
-        PLUME  
-        {  
-            name = Solid-Lower  
-            transformName = thrustTransform  
-            localRotation = 0,0,0  
-            localPosition = 0,0,0.55  
-            fixedScale = 1  
-            energy = 1  
-            speed = 1  
-        }  
-  
-* Solid-Upper    
-* Solid-Sepmotor    
-  
-        PLUME  
-        {  
-            name = Solid-Sepmotor  
-            transformName = thrustTransform  
-            localRotation = 0,0,0  
-            localPosition = 0,0,0.2  
-            fixedScale = 0.8  
-            energy = 1  
-            speed = 1  
-        }  
-  
-* Solid-Vacuum  
+* Hypergolic-OMS-White
+* Hypergolic-Vernier
+* Ion-Argon-Gridded
+* Ion-Krypton-Gridded
+* Ion-Krypton-Hall
+* Ion-Xenon-Gridded
+* Ion-Xenon-Hall
+* Kerolox-Lower 
+* Kerolox-Lower-F1 
+* Kerolox-Upper
+* Kerolox-Vernier
+* Solid-Lower  
+* Solid-Upper  
+* Solid-Sepmotor  
+* Solid-Vacuum
+* Turbofan
+* Turbojet
   
