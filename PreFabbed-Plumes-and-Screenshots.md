@@ -31,7 +31,7 @@ This page contains a list of the currently available plumes, by the name to call
 
 ###Screenshots and Configs  
 * Alcolox-Lower-A6  
-![Imgur](http://i.imgur.com/Bq2LFQx.png)![Imgur](http://i.imgur.com/8kh6L2K.png)
+![Imgur](http://i.imgur.com/Bq2LFQx.png)![Imgur](http://i.imgur.com/8kh6L2K.png)  
 ```
     PLUME
     {
@@ -44,8 +44,8 @@ This page contains a list of the currently available plumes, by the name to call
         speed = 1
     }
 ```
-* Ammonialox
-![Imgur](http://i.imgur.com/xvHRnfd.png)![Imgur](http://i.imgur.com/vxvxH4M.png)
+* Ammonialox  
+![Imgur](http://i.imgur.com/xvHRnfd.png)![Imgur](http://i.imgur.com/vxvxH4M.png)  
 ```
     PLUME
     {
@@ -59,7 +59,7 @@ This page contains a list of the currently available plumes, by the name to call
     }
 ```
 * Hydrogen-NTR  
-![Imgur](http://i.imgur.com/djxzslQ.png)![Imgur](http://i.imgur.com/h2CecQ3.png)
+![Imgur](http://i.imgur.com/djxzslQ.png)![Imgur](http://i.imgur.com/h2CecQ3.png)  
 ```
     PLUME
     {
@@ -73,7 +73,7 @@ This page contains a list of the currently available plumes, by the name to call
     }
 ```
 * Hydrolox-Lower  
-![Imgur](http://i.imgur.com/l0Dn0yY.png)![Imgur](http://i.imgur.com/cEx9ew0.png)
+![Imgur](http://i.imgur.com/l0Dn0yY.png)![Imgur](http://i.imgur.com/cEx9ew0.png)  
 ```
     PLUME
     {
@@ -87,7 +87,7 @@ This page contains a list of the currently available plumes, by the name to call
     }
 ```
 * Hydrolox-Upper  
-![Imgur](http://i.imgur.com/6YVDp3P.png)![Imgur](http://i.imgur.com/1KVTRzv.png)
+![Imgur](http://i.imgur.com/6YVDp3P.png)![Imgur](http://i.imgur.com/1KVTRzv.png)  
 ```
     PLUME
     {
@@ -101,7 +101,7 @@ This page contains a list of the currently available plumes, by the name to call
     }
 ```
 * Hydynelox-A7  
-![Imgur](http://i.imgur.com/m4lq8f4.png)![Imgur](http://i.imgur.com/GIkBFfA.png)
+![Imgur](http://i.imgur.com/m4lq8f4.png)![Imgur](http://i.imgur.com/GIkBFfA.png)  
 ```
     PLUME
     {
@@ -120,7 +120,7 @@ _Add screenshots from FASA_
 add config from FASA
 ```
 * Hypergolic-Lower  
-![Imgur](http://i.imgur.com/GN2FTQ7.png)![Imgur](http://i.imgur.com/nylgOAP.png)
+![Imgur](http://i.imgur.com/GN2FTQ7.png)![Imgur](http://i.imgur.com/nylgOAP.png)  
 ```
     PLUME
     {
@@ -134,7 +134,7 @@ add config from FASA
     }
 ```
 * Hypergolic-Upper  
-![Imgur](http://i.imgur.com/dnLTLmc.png)![Imgur](http://i.imgur.com/MLu9uOM.png)
+![Imgur](http://i.imgur.com/dnLTLmc.png)![Imgur](http://i.imgur.com/MLu9uOM.png)  
 ```
     PLUME
     {
@@ -148,7 +148,7 @@ add config from FASA
     }
 ```
 * Hypergolic-OMS-Red  
-![Imgur](http://i.imgur.com/gRdN3fE.png)![Imgur](http://i.imgur.com/XHrI6iE.png)
+![Imgur](http://i.imgur.com/gRdN3fE.png)![Imgur](http://i.imgur.com/XHrI6iE.png)  
 ```
     PLUME
     {
@@ -162,7 +162,7 @@ add config from FASA
     }
 ```
 * Hypergolic-OMS-White  
-![Imgur](http://i.imgur.com/F63z3fi.png)![Imgur](http://i.imgur.com/9BV4v8l.png)
+![Imgur](http://i.imgur.com/F63z3fi.png)![Imgur](http://i.imgur.com/9BV4v8l.png)  
 ```
     PLUME
     {
@@ -176,7 +176,7 @@ add config from FASA
     }
 ```
 * Hypergolic-Vernier  
-![Imgur](http://i.imgur.com/o1fNPfk.png)![Imgur](http://i.imgur.com/X0KwIly.png)
+![Imgur](http://i.imgur.com/o1fNPfk.png)![Imgur](http://i.imgur.com/X0KwIly.png)  
 ```
     PLUME
     {
@@ -190,7 +190,7 @@ add config from FASA
     }
 ```
 * Ion-Argon-Gridded  
-![Imgur](http://i.imgur.com/PHbnzUM.png)
+![Imgur](http://i.imgur.com/PHbnzUM.png)  
 ```
     PLUME
     {
@@ -204,7 +204,7 @@ add config from FASA
     }
 ```
 * Ion-Krypton-Gridded  
-![Imgur](http://i.imgur.com/St2bnOk.png)
+![Imgur](http://i.imgur.com/St2bnOk.png)  
 ```
     PLUME
     {
@@ -218,7 +218,7 @@ add config from FASA
     }
 ```
 * Ion-Krypton-Hall  
-![Imgur](http://i.imgur.com/IhAhj98.png)
+![Imgur](http://i.imgur.com/IhAhj98.png)  
 ```
     PLUME
     {
@@ -232,7 +232,7 @@ add config from FASA
     }
 ```
 * Ion-Xenon-Gridded  
-![Imgur](http://i.imgur.com/6MIfzhF.png)
+![Imgur](http://i.imgur.com/6MIfzhF.png)  
 ```
     PLUME
     {
@@ -246,7 +246,7 @@ add config from FASA
     }
 ```
 * Ion-Xenon-Hall  
-![Imgur](http://i.imgur.com/1OY6RC2.png)
+![Imgur](http://i.imgur.com/1OY6RC2.png)  
 ```
     PLUME
     {
@@ -260,7 +260,7 @@ add config from FASA
     }
 ```
 * Kerolox-Lower  
-![Imgur](http://i.imgur.com/a9PQFyA.png)![Imgur](http://i.imgur.com/emyQguG.png)
+![Imgur](http://i.imgur.com/a9PQFyA.png)![Imgur](http://i.imgur.com/emyQguG.png)  
 ```
     PLUME
     {
@@ -274,7 +274,7 @@ add config from FASA
     }
 ```
 * Kerolox-Lower-F1  
-![Imgur](http://i.imgur.com/Fg5isR0.png)![Imgur](http://i.imgur.com/W9jL7O4.png)
+![Imgur](http://i.imgur.com/Fg5isR0.png)![Imgur](http://i.imgur.com/W9jL7O4.png)  
 ```
     PLUME
     {
@@ -288,7 +288,7 @@ add config from FASA
     }
 ```
 * Kerolox-Upper  
-![Imgur](http://i.imgur.com/Otua9Ws.png)![Imgur](http://i.imgur.com/mWgDbIG.png)
+![Imgur](http://i.imgur.com/Otua9Ws.png)![Imgur](http://i.imgur.com/mWgDbIG.png)  
 ```
     PLUME
     {
@@ -302,7 +302,7 @@ add config from FASA
     }
 ```
 * Kerolox-Vernier  
-![Imgur](http://i.imgur.com/lcNaGuS.png)![Imgur](http://i.imgur.com/m7AfLbm.png)
+![Imgur](http://i.imgur.com/lcNaGuS.png)![Imgur](http://i.imgur.com/m7AfLbm.png)  
 ```
     PLUME
     {
@@ -316,7 +316,7 @@ add config from FASA
     }
 ```
 * Solid-Lower 
-![Imgur](http://i.imgur.com/DdZ1ISv.png)![Imgur](http://i.imgur.com/EWLUwZY.png)
+![Imgur](http://i.imgur.com/DdZ1ISv.png)![Imgur](http://i.imgur.com/EWLUwZY.png)  
 ```
 @PART[liquidEngine1-2]:FOR[RealPlume]:NEEDS[SmokeScreen]
 {
@@ -351,7 +351,7 @@ add config from FASA
 }
 ```
 * Solid-Upper  
-![Imgur](http://i.imgur.com/xQrGHCZ.png)![Imgur](http://i.imgur.com/WvmjX8W.png)
+![Imgur](http://i.imgur.com/xQrGHCZ.png)![Imgur](http://i.imgur.com/WvmjX8W.png)  
 ```
 @PART[liquidEngine1-2]:BEFORE[RealPlume]:NEEDS[SmokeScreen]
 {
@@ -386,7 +386,7 @@ add config from FASA
 }
 ```
 * Solid-Sepmotor  
-![Imgur](http://i.imgur.com/ERNfsx6.png)![Imgur](http://i.imgur.com/nZePega.png)
+![Imgur](http://i.imgur.com/ERNfsx6.png)![Imgur](http://i.imgur.com/nZePega.png)  
 ```
     PLUME
     {
@@ -400,7 +400,7 @@ add config from FASA
     }
 ```
 * Solid-Vacuum  
-![Imgur](http://i.imgur.com/4vNmFWP.png)![Imgur](http://i.imgur.com/zlqyVDp.png)
+![Imgur](http://i.imgur.com/4vNmFWP.png)![Imgur](http://i.imgur.com/zlqyVDp.png)  
 ```
     PLUME
     {
@@ -414,7 +414,7 @@ add config from FASA
     }
 ```
 * Turbofan  
-![Imgur](http://i.imgur.com/nxyHqhU.png)![Imgur](http://i.imgur.com/6M26KBs.png)
+![Imgur](http://i.imgur.com/nxyHqhU.png)![Imgur](http://i.imgur.com/6M26KBs.png)  
 ```
     PLUME
     {
@@ -434,7 +434,7 @@ add config from FASA
     }
 ```
 * Turbojet  
-![Imgur](http://i.imgur.com/1DgZvY0.png)![Imgur](http://i.imgur.com/RpSJ3Tk.png)
+![Imgur](http://i.imgur.com/1DgZvY0.png)![Imgur](http://i.imgur.com/RpSJ3Tk.png)  
 ```
     PLUME
     {
