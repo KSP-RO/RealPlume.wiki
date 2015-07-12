@@ -19,33 +19,57 @@ In general, you should select a plume based on the fuel your engine uses, and th
 ###Step 3 - Add the Plume to the Part
 This part is pretty easy.  Add a config to the `GameData/RealismOverhaul/SmokeScreen_EffectCfgs/` directory (preferrably in a sub-directory named after the mod you're working with).  Here's what we're adding for the LR-79 - contained in `liquidengine1-2.cfg` (retarget for your part name instead of liquidEngine1-2, and mention what the engine actually is, as shown):
 
-    @PART[liquidEngine1-2]:FOR[RealPlume]:NEEDS[SmokeScreen] //H-1/RS-27
+For Realism Overhaul:
+```
+@PART[liquidEngine1-2]:FOR[RealPlume]:NEEDS[SmokeScreen] //H-1/RS-27
+{
+    PLUME
     {
-        PLUME
+        name = Kerolox-Lower            //pre-fabbed plume you want
+        transformName = thrustTransform //which transform to attach the plume
+        localRotation = 0,0,0           //Optional - Any rotation needed
+        localPosition = 0,0,0           //Any offset needed
+        fixedScale = 1                  //Size adjustment to resize to engine
+        energy = 1                      //Adjust length of plume
+        speed = 1                       //Adjust speed to fit resize, 
+                                        //generally close to 1:1 with scale.
+    }
+    @MODULE[ModuleEngines*]
+    {
+        @name = ModuleEnginesRF
+    }
+    @MODULE[ModuleEngineConfigs]
+    {
+        %type = ModuleEnginesRF
+        @CONFIG,*   //Add the effect to every engine config
         {
-            name = Kerolox-Lower            //pre-fabbed plume you want
-            transformName = thrustTransform //which transform to attach the plume
-            localRotation = 0,0,0           //Optional - Any rotation needed
-            localPosition = 0,0,0           //Any offset needed
-            fixedScale = 1                  //Size adjustment to resize to engine
-            energy = 1                      //Adjust length of plume
-            speed = 1                       //Adjust speed to fit resize, 
-                                            //generally close to 1:1 with scale.
-        }
-        @MODULE[ModuleEngines*]
-        {
-            @name = ModuleEnginesRF
-        }
-        @MODULE[ModuleEngineConfigs]
-        {
-            %type = ModuleEnginesRF
-            @CONFIG,*   //Add the effect to every engine config
-            {
-                %powerEffectName = Kerolox-Lower
-            }
+            %powerEffectName = Kerolox-Lower
         }
     }
-
+}
+```
+For Stock:
+```
+@PART[liquidEngine1-2]:FOR[RealPlume]:NEEDS[SmokeScreen] //H-1/RS-27
+{
+    PLUME
+    {
+        name = Kerolox-Lower            //pre-fabbed plume you want
+        transformName = thrustTransform //which transform to attach the plume
+        localRotation = 0,0,0           //Optional - Any rotation needed
+        localPosition = 0,0,0           //Any offset needed
+        fixedScale = 1                  //Size adjustment to resize to engine
+        energy = 1                      //Adjust length of plume
+        speed = 1                       //Adjust speed to fit resize, 
+                                        //generally close to 1:1 with scale.
+    }
+    @MODULE[ModuleEngines*]
+    {
+        @name = ModuleEnginesFX
+        %powerEffectName = Kerolox-Lower
+    }
+}
+```
 Alternately, you can add multiple `PLUME` blocks if the different `ModuleEngineConfigs` CONFIGs use different fuels, or are designed for different stages / atmospheric conditions.  To do this, call out the different plumes like so:  
 
         @MODULE[ModuleEngineConfigs]
