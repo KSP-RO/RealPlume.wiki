@@ -28,10 +28,10 @@ This page contains a list of the currently available plumes, by the name to call
 * Solid-Vacuum
 * Turbofan
 * Turbojet
-  
-###Screenshots and Configs  
-* Alcolox-Lower-A6
 
+###Screenshots and Configs  
+* Alcolox-Lower-A6  
+![Imgur](http://i.imgur.com/Bq2LFQx.png)![Imgur](http://i.imgur.com/8kh6L2K.png)
 ```
     PLUME
     {
@@ -43,36 +43,414 @@ This page contains a list of the currently available plumes, by the name to call
         energy = 1
         speed = 1
     }
+```
+* Ammonialox
+![Imgur](http://i.imgur.com/xvHRnfd.png)![Imgur](http://i.imgur.com/vxvxH4M.png)
+```
+    PLUME
+    {
+        name = Ammonialox
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,1.1
+        fixedScale = 0.7
+        energy = 1
+        speed = 1
+    }
+```
+* Hydrogen-NTR  
+![Imgur](http://i.imgur.com/djxzslQ.png)![Imgur](http://i.imgur.com/h2CecQ3.png)
+```
+    PLUME
+    {
+        name = Hydrogen-NTR
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0.7
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+```
+* Hydrolox-Lower  
+![Imgur](http://i.imgur.com/l0Dn0yY.png)![Imgur](http://i.imgur.com/cEx9ew0.png)
+```
+    PLUME
+    {
+        name = Hydrolox-Lower
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,5
+        fixedScale = 1.4
+        energy = 1
+        speed = 1
+    }
+```
+* Hydrolox-Upper  
+![Imgur](http://i.imgur.com/6YVDp3P.png)![Imgur](http://i.imgur.com/1KVTRzv.png)
+```
+    PLUME
+    {
+        name = Hydrolox-Upper
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,5
+        fixedScale = 1.4
+        energy = 1
+        speed = 1
+    }
+```
+* Hydynelox-A7  
+![Imgur](http://i.imgur.com/m4lq8f4.png)![Imgur](http://i.imgur.com/GIkBFfA.png)
+```
+    PLUME
+    {
+        name = Hydynelox-A7
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0
+        fixedScale = 0.7
+        energy = 1
+        speed = 1
+    }
+```
+* Hypergolic-Apollo-SM  
+_Add screenshots from FASA_
+```
+add config from FASA
+```
+* Hypergolic-Lower  
+![Imgur](http://i.imgur.com/GN2FTQ7.png)![Imgur](http://i.imgur.com/nylgOAP.png)
+```
+    PLUME
+    {
+        name = Hypergolic-Lower
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition =0,0,5
+        fixedScale = 1.5
+        energy = 1
+        speed = 1
+    }
+```
+* Hypergolic-Upper  
+![Imgur](http://i.imgur.com/dnLTLmc.png)![Imgur](http://i.imgur.com/MLu9uOM.png)
+```
+    PLUME
+    {
+        name = Hypergolic-Upper
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition =0,0,5
+        fixedScale = 1.5
+        energy = 1
+        speed = 1
+    }
+```
+* Hypergolic-OMS-Red  
+![Imgur](http://i.imgur.com/gRdN3fE.png)![Imgur](http://i.imgur.com/XHrI6iE.png)
+```
+    PLUME
+    {
+        name = Hypergolic-OMS-Red
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0.5
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+```
+* Hypergolic-OMS-White  
+![Imgur](http://i.imgur.com/F63z3fi.png)![Imgur](http://i.imgur.com/9BV4v8l.png)
+```
+    PLUME
+    {
+        name = Hypergolic-OMS-White
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,-0.5
+        fixedScale = 3
+        energy = 1
+        speed = 1
+    }
+```
+* Hypergolic-Vernier  
+![Imgur](http://i.imgur.com/o1fNPfk.png)![Imgur](http://i.imgur.com/X0KwIly.png)
+```
+    PLUME
+    {
+        name = Hypergolic-Vernier
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,1
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+```
+* Ion-Argon-Gridded  
+![Imgur](http://i.imgur.com/PHbnzUM.png)
+```
+    PLUME
+    {
+        name = Ion-Argon-Gridded
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+```
+* Ion-Krypton-Gridded  
+![Imgur](http://i.imgur.com/St2bnOk.png)
+```
+    PLUME
+    {
+        name = Ion-Krypton-Gridded
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,-0.9
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+```
+* Ion-Krypton-Hall  
+![Imgur](http://i.imgur.com/IhAhj98.png)
+```
+    PLUME
+    {
+        name = Ion-Krypton-Hall
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,-0.05
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+```
+* Ion-Xenon-Gridded  
+![Imgur](http://i.imgur.com/6MIfzhF.png)
+```
+    PLUME
+    {
+        name = Ion-Xenon-Gridded
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,1
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+```
+* Ion-Xenon-Hall  
+![Imgur](http://i.imgur.com/1OY6RC2.png)
+```
+    PLUME
+    {
+        name = Ion-Xenon-Hall
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+```
+* Kerolox-Lower  
+![Imgur](http://i.imgur.com/a9PQFyA.png)![Imgur](http://i.imgur.com/emyQguG.png)
+```
+    PLUME
+    {
+        name = Kerolox-Lower
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,4
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+```
+* Kerolox-Lower-F1  
+![Imgur](http://i.imgur.com/Fg5isR0.png)![Imgur](http://i.imgur.com/W9jL7O4.png)
+```
+    PLUME
+    {
+        name = Kerolox-Lower-F1
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+```
+* Kerolox-Upper  
+![Imgur](http://i.imgur.com/Otua9Ws.png)![Imgur](http://i.imgur.com/mWgDbIG.png)
+```
+    PLUME
+    {
+        name = Kerolox-Upper
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,4
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+```
+* Kerolox-Vernier  
+![Imgur](http://i.imgur.com/lcNaGuS.png)![Imgur](http://i.imgur.com/m7AfLbm.png)
+```
+    PLUME
+    {
+        name = Kerolox-Vernier
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+```
+* Solid-Lower 
+![Imgur](http://i.imgur.com/DdZ1ISv.png)![Imgur](http://i.imgur.com/EWLUwZY.png)
+```
+@PART[liquidEngine1-2]:FOR[RealPlume]:NEEDS[SmokeScreen]
+{
+    PLUME
+    {
+        name = Solid-Lower
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,4
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
     @MODULE[ModuleEngines*]
     {
         @name = ModuleEnginesFX
-        %powerEffectName = Alcolox-Lower-A6
+        %powerEffectName = Solid-Lower
+    }
+}
+@PART[liquidEngine1-2]:FOR[zzRealPlume]
+{
+    @EFFECTS
+    {
+        @Solid-Lower
+        {
+            @MODEL_MULTI_PARTICLE_PERSIST[plume]
+            {
+                @localPosition = 0,0,3
+            }
+        }
+    }
+}
+```
+* Solid-Upper  
+![Imgur](http://i.imgur.com/xQrGHCZ.png)![Imgur](http://i.imgur.com/WvmjX8W.png)
+```
+@PART[liquidEngine1-2]:BEFORE[RealPlume]:NEEDS[SmokeScreen]
+{
+    PLUME
+    {
+        name = Solid-Upper
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,3
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+    @MODULE[ModuleEngines*]
+    {
+        @name = ModuleEnginesFX
+        %powerEffectName = Solid-Upper
+    }
+}
+@PART[liquidEngine1-2]:FOR[zzRealPlume]
+{
+    @EFFECTS
+    {
+        @Solid-Upper
+        {
+            @MODEL_MULTI_PARTICLE_PERSIST[plume]
+            {
+                @localPosition = 0,0,2
+            }
+        }
+    }
+}
+```
+* Solid-Sepmotor  
+![Imgur](http://i.imgur.com/ERNfsx6.png)![Imgur](http://i.imgur.com/nZePega.png)
+```
+    PLUME
+    {
+        name = Solid-Sepmotor
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0.3
+        fixedScale = 1
+        energy = 1
+        speed = 1
     }
 ```
-* Ammonialox
-* Hydrogen-NTR  
-* Hydrolox-Lower  
-* Hydrolox-Upper
-* Hydynelox-A7
-* Hypergolic-Apollo-SM
-* Hypergolic-Lower  
-* Hypergolic-Upper  
-* Hypergolic-OMS-Red  
-* Hypergolic-OMS-White
-* Hypergolic-Vernier
-* Ion-Argon-Gridded
-* Ion-Krypton-Gridded
-* Ion-Krypton-Hall
-* Ion-Xenon-Gridded
-* Ion-Xenon-Hall
-* Kerolox-Lower 
-* Kerolox-Lower-F1 
-* Kerolox-Upper
-* Kerolox-Vernier
-* Solid-Lower  
-* Solid-Upper  
-* Solid-Sepmotor  
-* Solid-Vacuum
-* Turbofan
-* Turbojet
+* Solid-Vacuum  
+![Imgur](http://i.imgur.com/4vNmFWP.png)![Imgur](http://i.imgur.com/zlqyVDp.png)
+```
+    PLUME
+    {
+        name = Solid-Vacuum
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+```
+* Turbofan  
+![Imgur](http://i.imgur.com/nxyHqhU.png)![Imgur](http://i.imgur.com/6M26KBs.png)
+```
+    PLUME
+    {
+        name = Turbofan
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,-0.2
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+    @MODULE[ModuleEngines*]
+    {
+        @name = ModuleEnginesFX
+        %powerEffectName = Turbofan
+        %spoolEffectName = Turbofan-Spool
+    }
+```
+* Turbojet  
+![Imgur](http://i.imgur.com/1DgZvY0.png)![Imgur](http://i.imgur.com/RpSJ3Tk.png)
+```
+    PLUME
+    {
+        name = Turbojet
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,-0.2
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+    @MODULE[ModuleEngines*]
+    {
+        @name = ModuleEnginesFX
+        %powerEffectName = Turbojet
+        %spoolEffectName = Turbojet-Spool
+    }
+```
   
