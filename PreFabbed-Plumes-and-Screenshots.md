@@ -318,37 +318,17 @@ add config from FASA
 * Solid-Lower 
 ![Imgur](http://i.imgur.com/DdZ1ISv.png)![Imgur](http://i.imgur.com/EWLUwZY.png)  
 ```
-@PART[liquidEngine1-2]:FOR[RealPlume]:NEEDS[SmokeScreen]
-{
     PLUME
     {
         name = Solid-Lower
         transformName = thrustTransform
         localRotation = 0,0,0
-        localPosition = 0,0,4
+        flarePosition = 0,0,4
+        plumePosition = 0,0,3
         fixedScale = 1
         energy = 1
         speed = 1
     }
-    @MODULE[ModuleEngines*]
-    {
-        @name = ModuleEnginesFX
-        %powerEffectName = Solid-Lower
-    }
-}
-@PART[liquidEngine1-2]:FOR[zzRealPlume]
-{
-    @EFFECTS
-    {
-        @Solid-Lower
-        {
-            @MODEL_MULTI_PARTICLE_PERSIST[plume]
-            {
-                @localPosition = 0,0,3
-            }
-        }
-    }
-}
 ```
 * Solid-Upper  
 ![Imgur](http://i.imgur.com/xQrGHCZ.png)![Imgur](http://i.imgur.com/WvmjX8W.png)  
@@ -360,30 +340,12 @@ add config from FASA
         name = Solid-Upper
         transformName = thrustTransform
         localRotation = 0,0,0
-        localPosition = 0,0,3
+        flarePosition = 0,0,3
+        plumePosition = 0,0,2
         fixedScale = 1
         energy = 1
         speed = 1
     }
-    @MODULE[ModuleEngines*]
-    {
-        @name = ModuleEnginesFX
-        %powerEffectName = Solid-Upper
-    }
-}
-@PART[liquidEngine1-2]:FOR[zzRealPlume]
-{
-    @EFFECTS
-    {
-        @Solid-Upper
-        {
-            @MODEL_MULTI_PARTICLE_PERSIST[plume]
-            {
-                @localPosition = 0,0,2
-            }
-        }
-    }
-}
 ```
 * Solid-Sepmotor  
 ![Imgur](http://i.imgur.com/ERNfsx6.png)![Imgur](http://i.imgur.com/nZePega.png)  
