@@ -14,6 +14,18 @@ This will replace the in-game title of the engine with the title used in the par
 ###Step 2 - Select a Prefabbed Plume
 In general, you should select a plume based on the fuel your engine uses, and the atmospheric condition in which the engine is to be used.  For our example, we're going to configure the LR-79 (Which uses the stock MainSail part as a basis).  It's a first-stage engine, and the particular config we'll be working with uses Kerosene and Liquid Oxygen, so we'll be using the **Kerolox-Lower** prefab config.
 
+**Some guidelines to selecting a good plume to use, if you're not using RealFuels:**
+Kerolox - High Thrust, low efficiency
+Hydrolox - Low Thrust, High efficiency
+Hypergolic - High Thrust, low efficiency, long storage time
+NTR - Nuclear Thermal Rocket (like the NERVA)
+Lower - First stage engines, optimized for 1 atmosphere
+Upper - Upper stage engines, optimized for upper atmosphere and vacuum
+OMS - Lander and maneuvering engines, optimized for vacuum
+Vernier - Small attitude engines for launch vehicles
+Hall - Ring-shaped ion thruster
+Gridded - Filled in circle-shaped ion thruster
+
 [Have a look at this page for the currently available prefab plumes.](https://github.com/KSP-RO/RealPlume/wiki/PreFabbed-Plumes-and-Screenshots)
 
 ###Step 3 - Add the Plume to the Part
