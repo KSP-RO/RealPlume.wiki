@@ -109,6 +109,7 @@ A nice easy way to find out exactly what it's called is to open ModuleManager's 
 Once you have your part set up with a config, it's time to go in-game and see our handiwork (and size the plume to match the part).  Your setup in-game should look something like this (I normally do the plume configs at night, since they're easiest to see against the black sky, but screenshots look a little better during the day):  
 ![Plume Tweaking Setup](http://i.imgur.com/e7dloc7.png)
 The SmokeScreen window is brought up from Blizzy's toolbar, there are generally a few different effects in play, all use the same size scale:  
+![Plume|Flare Alignment image](http://i.imgur.com/yhI0p41.jpg)
 * `plume` - The actual plume.  Check this one second, it should line up nicely with the flare effect.  Not all engines have flares, in which case check this first.
 * `flare` - A small spout in the nozzle to represent the high-pressure gas present there.  I recommend positioning and sizing this effect, then copying the size / position to the plume config.  The prefabs are designed to line up.
 * `slag` - An SRB effect, to represent still-burning bits of solid rocket particulate that are expelled with the flames.
