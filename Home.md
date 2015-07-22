@@ -14,7 +14,7 @@ We strongly recommend using CKAN for installation, but if you insist on doing it
 3. Download the latest [ModuleManager plugin here](http://forum.kerbalspaceprogram.com/threads/55219)
 3. Download Real Plume configs for your engines:
  1. [Realism Overhaul](https://github.com/KSP-RO/RealismOverhaul/releases)
- 2. More to come eventually
+ 2. [Real Plume - Stock Configs](https://github.com/KSP-RO/RealPlume-StockConfigs/releases) 
 4. Install all of the above to your GameData directory.
 
 ##Adding a RealPlume to your engine
