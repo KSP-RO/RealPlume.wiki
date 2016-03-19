@@ -3,8 +3,10 @@ This page contains a list of the currently available plumes, by the name to call
 ###List of Prefabs  
 * Alcolox-Lower-A6
 * Ammonialox
-* Hydrogen-NTR  
+* Hydrogen-NTR 
+* Hydrogen-NTR-HighTemp
 * Hydrolox-Lower  
+* Hydrolox-Red
 * Hydrolox-Upper
 * Hydynelox-A7
 * Hypergolic-Apollo-SM
@@ -12,6 +14,7 @@ This page contains a list of the currently available plumes, by the name to call
 * Hypergolic-Upper  
 * Hypergolic-OMS-Red  
 * Hypergolic-OMS-White
+* Hypergolic-OMS-Grey
 * Hypergolic-Vernier
 * Ion-Argon-Gridded
 * Ion-Krypton-Gridded
