@@ -6,7 +6,7 @@ This page contains a list of the currently available plumes, by the name to call
 * Hydrogen-NTR 
 * Hydrogen-NTR-HighTemp
 * Hydrolox-Lower  
-* Hydrolox-Red
+* Hydrolox-Red - No Longer Available
 * Hydrolox-Upper
 * Hydynelox-A7
 * Hypergolic-Apollo-SM
