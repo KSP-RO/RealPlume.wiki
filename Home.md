@@ -1,12 +1,12 @@
-#Real Plume
+# Real Plume
 Get tired of the little tiny spouts of flame the Kerbals call Rocket Exhaust? Wish your plumes expanded like they do in real life, giving you that immersive realistic feel of spaceflight?  Well look no further, Real Plume is here to save the day!
 
-##Overview
+## Overview
 Real Plume is a set of FX and prefabbed configs for Sarbian's Smokescreen Plugin.  At the core is a series of polished prefabricated generic plumes. They've been designed to be easily attached to any engine with a single node in a config file, bypassing the work of tweaking and adjusting a plume for every single engine.
 
 Screenshots go here Eventually
 
-##Installation
+## Installation
 We strongly recommend using CKAN for installation, but if you insist on doing it yourself, do the following:
 
 1. Download the latest [RealPlume release here](https://github.com/KSP-RO/RealPlume/releases)
@@ -17,5 +17,5 @@ We strongly recommend using CKAN for installation, but if you insist on doing it
  2. [Real Plume - Stock Configs](https://github.com/KSP-RO/RealPlume-StockConfigs/releases) - for "stock" installs
 4. Install all of the above to your GameData directory.
 
-##Adding a RealPlume to your engine
+## Adding a RealPlume to your engine
 It's quite simple, by design.  [See this wiki page for a detailed guide on how it's done.](https://github.com/KSP-RO/RealPlume/wiki/Adding-a-Plume-to-an-Engine)
