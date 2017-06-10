@@ -82,28 +82,27 @@ For engines that have multiple engine configurations available (like with the Re
             %powerEffectName = Kerolox-Lower
         }
     }
-
 ```
 
 Alternately, you can add multiple `PLUME` blocks if the different `ModuleEngineConfigs` CONFIGs use different fuels, or are designed for different stages / atmospheric conditions. To do this, call out the different plumes like so:  
 
 ```
-@MODULE[ModuleEngineConfigs]
-{
-    // Add the Kerolox-Lower effect to this specific engine configuration.
-
-    @CONFIG[F-1A]
+    @MODULE[ModuleEngineConfigs]
     {
-        %powerEffectName = Kerolox-Lower
-    }
+        // Add the Kerolox-Lower effect to this specific engine configuration.
 
-    // Add the Hydrolox-Lower effect to this specific engine configuration.
+        @CONFIG[F-1A]
+        {
+            %powerEffectName = Kerolox-Lower
+        }
 
-    @CONFIG[RS-25D]
-    {
-        %powerEffectName = Hydrolox-Lower
+        // Add the Hydrolox-Lower effect to this specific engine configuration.
+
+        @CONFIG[RS-25D]
+        {
+            %powerEffectName = Hydrolox-Lower
+        }
     }
-}
 ```
 
 Finally, double check in the original part file for the transformName. Nearly always called out as `thrustVectorTransformName = thrustTransform`, but there are exceptions often enough to warrant the double-check.  The `thrustVectorTransformName` always resides in the `ModuleEngines`, `ModuleEnginesFX`, or `ModuleEnginesRF` node, and it references the title given to the thrust vector in the part's game model.
@@ -142,7 +141,7 @@ Everything past this should be ignored, unless you want to copy the config and m
 Right off the bat, it looks like the scale is slightly too big, and we're a bit too low. Setting:
 
 ```
-localPosition = 0,0,1.85
+localPosition = 0.0, 0.0, 1.85
 fixedScale = 0.75
 ```
 
