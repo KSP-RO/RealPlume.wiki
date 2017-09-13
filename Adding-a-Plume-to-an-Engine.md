@@ -20,6 +20,7 @@ In general, you should select a plume based on the fuel your engine uses, and th
 **Some guidelines to selecting a good plume to use, if you're not using RealFuels:**
 
 * Kerolox - High Thrust, low efficiency
+* Cryogenic - Cryogenic fueled based engines
 * Hydrolox - Low Thrust, High efficiency
 * Hypergolic - High Thrust, low efficiency, long storage time
 * NTR - Nuclear Thermal Rocket (like the NERVA)
