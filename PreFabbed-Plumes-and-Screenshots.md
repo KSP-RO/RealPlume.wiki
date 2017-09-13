@@ -3,10 +3,12 @@ This page contains a list of the currently available plumes, by the name to call
 ### List of Prefabs  
 * Alcolox-Lower-A6
 * Ammonialox
+* Cryogenic-UpperLower-125
+* Cryogenic-UpperLower-25
+* Cryogenic-UpperLower-375
 * Hydrogen-NTR 
 * Hydrogen-NTR-HighTemp
 * Hydrolox-Lower  
-* Hydrolox-Red - No Longer Available
 * Hydrolox-Upper
 * Hydynelox-A7
 * Hypergolic-Apollo-SM
@@ -57,6 +59,54 @@ This page contains a list of the currently available plumes, by the name to call
         localRotation = 0,0,0
         localPosition = 0,0,1.1
         fixedScale = 0.7
+        energy = 1
+        speed = 1
+    }
+```
+* Cryogenic-UpperLower-125 
+
+<img src="https://i.imgur.com/0tsO0Hr.png" width="257" height="450"/><img src="https://i.imgur.com/5ygnKyf.png" width="257" height="450"/>  
+
+```
+    PLUME
+    {
+        name = Cryogenic-UpperLower-125
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+```
+* Cryogenic-UpperLower-25 
+
+<img src="https://i.imgur.com/NyY7VHH.png" width="257" height="450"/><img src="https://i.imgur.com/tzs7pNv.png" width="257" height="450"/>  
+
+```
+    PLUME
+    {
+        name = Cryogenic-UpperLower-25
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0
+        fixedScale = 1
+        energy = 1
+        speed = 1
+    }
+```
+* Cryogenic-UpperLower-375
+
+<img src="https://i.imgur.com/TEuQ5NJ.png" width="257" height="450"/><img src="https://i.imgur.com/ymzePWm.png" width="257" height="450"/>  
+
+```
+    PLUME
+    {
+        name = Cryogenic-UpperLower-375
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0
+        fixedScale = 1
         energy = 1
         speed = 1
     }
