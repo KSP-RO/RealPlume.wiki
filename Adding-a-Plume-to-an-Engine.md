@@ -246,7 +246,7 @@ Sometimes, for oddly shaped nozzles or for some size scales, you still don't get
     {
         @EffectName
         {
-            @MODEL_MULTI_PARTICLE_PERSIST[flare]
+            @MODEL_MULTI_SHURIKEN_PERSIST[flare]
             {
                 @fixedScale = 200
                 %offset = 199
