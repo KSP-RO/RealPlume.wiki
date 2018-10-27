@@ -10,8 +10,8 @@ Screenshots go here Eventually
 We strongly recommend using CKAN for installation, but if you insist on doing it yourself, do the following:
 
 1. Download the latest [RealPlume release here](https://github.com/KSP-RO/RealPlume/releases)
-2. Download the latest [SmokeScreen plugin here](http://forum.kerbalspaceprogram.com/threads/71630)
-3. Download the latest [ModuleManager plugin here](http://forum.kerbalspaceprogram.com/threads/55219)
+2. Download the latest [SmokeScreen plugin here](https://forum.kerbalspaceprogram.com/index.php?/topic/64987-14-smokescreen-280-extended-fx-plugin-march-10th-2018/)
+3. Download the latest [ModuleManager plugin here](https://forum.kerbalspaceprogram.com/index.php?/topic/50533-150-module-manager-310-october-15th-2018-its-dangerous-to-go-alone-take-those-cats-with-you/)
 3. Download Real Plume configs for your engines (choose one, depending on your install type):
  1. [Realism Overhaul](https://github.com/KSP-RO/RealismOverhaul/releases) - for RO installs
  2. [Real Plume - Stock Configs](https://github.com/KSP-RO/RealPlume-StockConfigs/releases) - for "stock" installs
