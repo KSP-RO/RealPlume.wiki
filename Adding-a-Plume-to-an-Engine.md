@@ -39,7 +39,7 @@ This part is pretty easy. Add a config to the `GameData/RealismOverhaul/SmokeScr
 
 Do note that all fields with letters (not numbers) are case sensitive, this includes the name, and transformName at present.
 
-The `localPosition` and `flarePosition`, `plumePosiion`, `smokePosition` fields are interchangable **but** not compatible. Generally, it is better to use the separate flare, plume and smoke positions, as it is much easier to adjust the overall plume appearance without requiring additional Module Manager passes that add to the overall patching overhead (more of that later).
+The `localPosition` and `flarePosition`, `plumePosition`, `smokePosition` fields are interchangable **but** not compatible. Generally, it is better to use the separate flare, plume and smoke positions, as it is much easier to adjust the overall plume appearance without requiring additional Module Manager passes that add to the overall patching overhead (more of that later).
 
 **Sample RealPlume config:**
 
