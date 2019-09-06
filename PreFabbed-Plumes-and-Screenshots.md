@@ -25,6 +25,7 @@ This page contains a list of the currently available plumes, by the name to call
 * Ion-Krypton-Hall
 * Ion-Xenon-Gridded
 * Ion-Xenon-Hall
+* Kerolox_LowerIbis
 * Kerolox_UpperEagle
 * Kerolox-Lower 
 * Kerolox-Lower-F1 
@@ -364,6 +365,32 @@ add config from FASA
         fixedScale = 1
         energy = 1
         speed = 1
+    }
+```
+* Kerolox_LowerIbis
+
+![](https://i.imgur.com/sV2HQpo.png)![](https://i.imgur.com/KKVPzXs.png)
+
+```
+    PLUME
+    {
+    name = Kerolox_LowerIbis
+    transformName = thrustTransform
+    localRotation = 0,0,0
+    localPosition = 0,0,0
+    emissionMult = 1
+    speed = 1
+    energy = 1
+
+    lampPosition = 0,0,0
+    lampScale = 0.5
+
+    plumePosition = 0,0,0
+    plumeScale = 0.4
+
+    flarePosition = 0,0,0.3
+    flareScale = 0.04
+
     }
 ```
 
