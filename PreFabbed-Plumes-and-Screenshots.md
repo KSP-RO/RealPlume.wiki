@@ -11,6 +11,7 @@ This page contains a list of the currently available plumes, by the name to call
 * Cryogenic-UpperLower-375
 * Hydrogen-NTR 
 * Hydrogen-NTR-HighTemp
+* Hydrolox_LowerBlaze
 * Hydrolox-Lower  
 * Hydrolox-Upper
 * Hydynelox-A7
@@ -211,6 +212,41 @@ Another very thin Cryogenic booster engine, this is slightly stronger than the S
         speed = 1
     }
 ```
+
+* Hydrolox_LowerBlaze
+
+![](https://i.imgur.com/4oMfHBA.png)![](https://i.imgur.com/tzBcf0s.png)
+
+```
+			PLUME
+			{
+			name = Hydrolox_LowerBlaze
+			transformName = thrustTransform
+			localRotation = 0,0,0
+			localPosition = 0,0,0
+			energy = 1
+			speed = 1
+			emissionMult = 0.5
+
+			flarePosition = 0,0,1
+			flareScale = 0.5
+
+			fumePosition = 0,0,2
+			fumeScale = 2.2
+
+			plumePosition = 0,0,2
+			plumeScale = 1.8
+
+			shockconePosition = 0,0,2.5
+			shockconeScale = 1.5
+
+			blazePosition = 0,0,1
+			blazeScale = 1.8
+
+
+			}
+```
+
 * Hydrolox-Lower  
 ![Imgur](http://i.imgur.com/l0Dn0yY.png)![Imgur](http://i.imgur.com/cEx9ew0.png)  
 ```
