@@ -15,6 +15,7 @@ This page contains a list of the currently available plumes, by the name to call
 * Hydrolox-Lower  
 * Hydrolox-Upper
 * Hydynelox-A7
+* Hypergolic_UpperWhite
 * Hypergolic-Apollo-SM
 * Hypergolic-Lower  
 * Hypergolic-Upper  
@@ -290,6 +291,30 @@ Another very thin Cryogenic booster engine, this is slightly stronger than the S
         speed = 1
     }
 ```
+
+* Hypergolic_UpperWhite
+
+![](https://i.imgur.com/xGb9AZH.png)![](https://i.imgur.com/9425xY5.png)
+
+```
+    PLUME
+    {
+    name = Hypergolic_UpperWhite
+    transformName = thrustTransform
+    localRotation = 0,0,0
+    localPosition = 0,0,0
+    energy = 1
+    speed = 1
+    emissionMult = 0.5
+
+    corePosition = 0,0,0
+    coreScale = 2
+
+    plumePosition = 0,0,0
+    plumeScale = 1
+    }
+```
+
 * Hypergolic-Apollo-SM  
 _Add screenshots from FASA_
 ```
