@@ -4,6 +4,7 @@ This page contains a list of the currently available plumes, by the name to call
 * Alcolox-Lower-A6
 * Ammonialox
 * Cryogenic_Lower_Ablative_CE
+* Cryogenic_LowerSSME_CE
 * Cryogenic-UpperLower-125
 * Cryogenic-UpperLower-25
 * Cryogenic-UpperLower-375
@@ -91,8 +92,33 @@ Based on the RS68, this is suitable for a hydrolox booster engine with an ablati
 
       }
 ```
-* Cryogenic-UpperLower-125 
+* Cryogenic_LowerSSME_CE
 
+A very thin and whispy plume suitable for a very clean burning engine with a very transparent plume. No flare effect so best used if the engine has a nice emmisive on the inside of the engine bell.
+
+![](https://i.imgur.com/2xxCJ9J.png)![](https://i.imgur.com/fOHWHYd.png)
+* Cryogenic-UpperLower-125 
+```
+      PLUME
+      {
+      name = Cryogenic_LowerSSME_CE
+      transformName = thrustTransform
+      localRotation = 0,0,0
+      localPosition = 0,0,0
+
+      speed = 1
+      energy = 1
+      emissionMult = 1
+
+      shockPosition = 0,0,0.3
+      shockScale = 0.4
+
+      plumePosition = 0,0,0
+      plumeScale = 1.2
+
+      plume2Scale = 0.6
+      }
+```
 <img src="https://i.imgur.com/0tsO0Hr.png" width="257" height="450"/><img src="https://i.imgur.com/5ygnKyf.png" width="257" height="450"/>  
 
 ```
