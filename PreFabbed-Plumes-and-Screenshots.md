@@ -5,6 +5,7 @@ This page contains a list of the currently available plumes, by the name to call
 * Ammonialox
 * Cryogenic_Lower_Ablative_CE
 * Cryogenic_LowerSSME_CE
+* Cryogenic_LowerRed_CE
 * Cryogenic-UpperLower-125
 * Cryogenic-UpperLower-25
 * Cryogenic-UpperLower-375
@@ -98,7 +99,7 @@ Based on the RS68, this is suitable for a hydrolox booster engine with an ablati
 A very thin and whispy plume suitable for a very clean burning engine with a very transparent plume. No flare effect so best used if the engine has a nice emmisive on the inside of the engine bell.
 
 ![](https://i.imgur.com/2xxCJ9J.png)![](https://i.imgur.com/fOHWHYd.png)
-* Cryogenic-UpperLower-125 
+
 ```
       PLUME
       {
@@ -120,6 +121,36 @@ A very thin and whispy plume suitable for a very clean burning engine with a ver
       plume2Scale = 0.6
       }
 ```
+* Cryogenic_LowerRed_CE
+
+![](https://i.imgur.com/GoZw6xp.png)![](https://i.imgur.com/jL1qkEf.png)
+
+Another very thin Cryogenic booster engine, this is slightly stronger than the SSME one. The red colour implies a slightly more Oxidiser rich mixture. Dual shock cones fade out one after the other.
+
+```
+      PLUME
+      {
+      name = Cryogenic_LowerRed_CE
+      transformName = thrustTransform
+      localRotation = 0,0,0
+      localPosition = 0,0,0
+
+      speed = 1
+      energy = 1
+      emissionMult = 1
+
+      corePosition = 0,0,0
+      coreScale = 0.4
+
+      plumePosition = 0,0,0.2
+      plumeScale = 0.8
+
+      plume2Scale = 0.6
+      }
+```
+
+* Cryogenic-UpperLower-125 
+
 <img src="https://i.imgur.com/0tsO0Hr.png" width="257" height="450"/><img src="https://i.imgur.com/5ygnKyf.png" width="257" height="450"/>  
 
 ```
