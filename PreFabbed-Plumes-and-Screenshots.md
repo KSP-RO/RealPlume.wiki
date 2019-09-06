@@ -65,6 +65,8 @@ This page contains a list of the currently available plumes, by the name to call
     }
 ```
 * Cryogenic_LowerAblative_CE
+
+Based on the RS68, this is suitable for a hydrolox booster engine with an ablative nozzle.
 ```
       PLUME
       {
