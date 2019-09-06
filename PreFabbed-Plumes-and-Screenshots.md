@@ -3,6 +3,7 @@ This page contains a list of the currently available plumes, by the name to call
 ### List of Prefabs  
 * Alcolox-Lower-A6
 * Ammonialox
+* Cryogenic_Lower_Ablative_CE
 * Cryogenic-UpperLower-125
 * Cryogenic-UpperLower-25
 * Cryogenic-UpperLower-375
@@ -62,6 +63,30 @@ This page contains a list of the currently available plumes, by the name to call
         energy = 1
         speed = 1
     }
+```
+* Cryogenic_LowerAblative_CE
+```
+      PLUME
+      {
+      name = Cryogenic_LowerAblative_CE
+      transformName = thrustTransform
+      localRotation = 0,0,0
+      localPosition = 0,0,0
+
+      speed = 1
+      energy = 1
+      emissionMult = 1
+
+      flarePosition = 0,0,0
+      flareScale = 1
+
+      corePosition = 0,0,0
+      coreScale = 1
+
+      plumePosition = 0,-0.2,0
+      plumeScale = 1
+
+      }
 ```
 * Cryogenic-UpperLower-125 
 
