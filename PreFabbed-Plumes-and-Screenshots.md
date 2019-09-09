@@ -130,6 +130,41 @@ Another very thin Cryogenic booster engine, this is slightly stronger than the S
       }
 ```
 
+* Hydrolox_LowerBlaze
+
+![](https://i.imgur.com/4oMfHBA.png)![](https://i.imgur.com/tzBcf0s.png)
+
+```
+			PLUME
+			{
+			name = Hydrolox_LowerBlaze
+			transformName = thrustTransform
+			localRotation = 0,0,0
+			localPosition = 0,0,0
+			energy = 1
+			speed = 1
+			emissionMult = 0.5
+
+			flarePosition = 0,0,1
+			flareScale = 0.5
+
+			fumePosition = 0,0,2
+			fumeScale = 2.2
+
+			plumePosition = 0,0,2
+			plumeScale = 1.8
+
+			shockconePosition = 0,0,2.5
+			shockconeScale = 1.5
+
+			blazePosition = 0,0,1
+			blazeScale = 1.8
+
+
+			}
+```
+
+## Legacy Plumes
   
 * Alcolox-Lower-A6  
 ![Imgur](http://i.imgur.com/Bq2LFQx.png)![Imgur](http://i.imgur.com/8kh6L2K.png)  
@@ -221,40 +256,6 @@ Another very thin Cryogenic booster engine, this is slightly stronger than the S
         energy = 1
         speed = 1
     }
-```
-
-* Hydrolox_LowerBlaze
-
-![](https://i.imgur.com/4oMfHBA.png)![](https://i.imgur.com/tzBcf0s.png)
-
-```
-			PLUME
-			{
-			name = Hydrolox_LowerBlaze
-			transformName = thrustTransform
-			localRotation = 0,0,0
-			localPosition = 0,0,0
-			energy = 1
-			speed = 1
-			emissionMult = 0.5
-
-			flarePosition = 0,0,1
-			flareScale = 0.5
-
-			fumePosition = 0,0,2
-			fumeScale = 2.2
-
-			plumePosition = 0,0,2
-			plumeScale = 1.8
-
-			shockconePosition = 0,0,2.5
-			shockconeScale = 1.5
-
-			blazePosition = 0,0,1
-			blazeScale = 1.8
-
-
-			}
 ```
 
 * Hydrolox-Lower  
