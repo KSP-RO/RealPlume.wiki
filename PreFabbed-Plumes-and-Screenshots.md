@@ -11,6 +11,10 @@ This page contains a list of the currently available plumes, by the name to call
 * Kerolox_LowerBlaze
 * Kerolox_LowerIbis
 * Kerolox_UpperEagle
+* Nuclear_GasCore_LH2
+* Nuclear_GasCore_Open_LH2
+* Nuclear_SolidCore_LH2
+* Nuclear_SolidCore_LOX
 
 ### Legacy Plumes 
 * Alcolox-Lower-A6
