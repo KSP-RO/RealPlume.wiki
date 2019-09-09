@@ -54,7 +54,7 @@ This section contains some preview screenshots and sample configs. Note that ALL
 
 ``alphaMult``: is a newly added alternative. It controls the alpha transparency of the plume particles. Can be used to make plumes look thinner or stronger. Recommend making use of this with multi nozzle engine clusters so that the plume looks discrete and not a big blown out blob.
 
-``saturationMult``: Use to control the plume saturation. Some plumes will have saturationMult curves within the prefab but saturationMult within the PLUME node will control saturation globally.
+``saturationMult``: Use to control the plume saturation. Some plumes will have ``saturationMult`` curves within the prefab but ``saturationMult`` within the ``PLUME`` node will control saturation globally.
 
 Note that many of the new plumes added in v12.0.0 onwards may have new parameters to control individual plume effects such as ``corePosition`` ``fumePosition`` ``blazeScale`` and so on. Its always a good idea to refer to the sample configs below.
 
