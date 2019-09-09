@@ -1,21 +1,28 @@
 # PreFabbed Plumes and Screenshots  
 This page contains a list of the currently available plumes, by the name to call out in your part config.    
-### List of Prefabs  
-* Alcolox-Lower-A6
-* Ammonialox
+## List of Prefabs 
+
+### New Plumes added since V12.0.0
 * Cryogenic_Lower_Ablative_CE
 * Cryogenic_LowerSSME_CE
 * Cryogenic_LowerRed_CE
+* Hydrolox_LowerBlaze
+* Hypergolic_UpperWhite
+* Kerolox_LowerBlaze
+* Kerolox_LowerIbis
+* Kerolox_UpperEagle
+
+### Legacy Plumes 
+* Alcolox-Lower-A6
+* Ammonialox
 * Cryogenic-UpperLower-125
 * Cryogenic-UpperLower-25
 * Cryogenic-UpperLower-375
 * Hydrogen-NTR 
 * Hydrogen-NTR-HighTemp
-* Hydrolox_LowerBlaze
 * Hydrolox-Lower  
 * Hydrolox-Upper
 * Hydynelox-A7
-* Hypergolic_UpperWhite
 * Hypergolic-Apollo-SM
 * Hypergolic-Lower  
 * Hypergolic-Upper  
@@ -28,9 +35,6 @@ This page contains a list of the currently available plumes, by the name to call
 * Ion-Krypton-Hall
 * Ion-Xenon-Gridded
 * Ion-Xenon-Hall
-* Kerolox_LowerBlaze
-* Kerolox_LowerIbis
-* Kerolox_UpperEagle
 * Kerolox-Lower 
 * Kerolox-Lower-F1 
 * Kerolox-Upper
@@ -42,35 +46,9 @@ This page contains a list of the currently available plumes, by the name to call
 * Turbofan
 * Turbojet
 
-### Screenshots and Configs  
-* Alcolox-Lower-A6  
-![Imgur](http://i.imgur.com/Bq2LFQx.png)![Imgur](http://i.imgur.com/8kh6L2K.png)  
-```
-    PLUME
-    {
-        name = Alcolox-Lower-A6
-        transformName = thrustTransform
-        localRotation = 0,0,0
-        localPosition = 0,0,5.5
-        fixedScale = 0.9
-        energy = 1
-        speed = 1
-    }
-```
-* Ammonialox  
-![Imgur](http://i.imgur.com/xvHRnfd.png)![Imgur](http://i.imgur.com/vxvxH4M.png)  
-```
-    PLUME
-    {
-        name = Ammonialox
-        transformName = thrustTransform
-        localRotation = 0,0,0
-        localPosition = 0,0,1.1
-        fixedScale = 0.7
-        energy = 1
-        speed = 1
-    }
-```
+## Screenshots and Configs
+
+### New Plumes added since V12.0.0
 * Cryogenic_LowerAblative_CE
 
 Based on the RS68, this is suitable for a hydrolox booster engine with an ablative nozzle.
@@ -150,6 +128,36 @@ Another very thin Cryogenic booster engine, this is slightly stronger than the S
 
       plume2Scale = 0.6
       }
+```
+
+  
+* Alcolox-Lower-A6  
+![Imgur](http://i.imgur.com/Bq2LFQx.png)![Imgur](http://i.imgur.com/8kh6L2K.png)  
+```
+    PLUME
+    {
+        name = Alcolox-Lower-A6
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,5.5
+        fixedScale = 0.9
+        energy = 1
+        speed = 1
+    }
+```
+* Ammonialox  
+![Imgur](http://i.imgur.com/xvHRnfd.png)![Imgur](http://i.imgur.com/vxvxH4M.png)  
+```
+    PLUME
+    {
+        name = Ammonialox
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,1.1
+        fixedScale = 0.7
+        energy = 1
+        speed = 1
+    }
 ```
 
 * Cryogenic-UpperLower-125 
