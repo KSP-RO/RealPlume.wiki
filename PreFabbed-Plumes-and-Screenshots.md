@@ -48,6 +48,15 @@ This page contains a list of the currently available plumes, by the name to call
 
 ## Screenshots and Configs
 
+This section contains some preview screenshots and sample configs. Note that ALL plumes have some global adjustment parameters ``emissionMult``,``alphaMult`` and ``saturationMult``. If not specified ``emissionMult`` defaults to a value of 0.5, ``alphaMult`` and ``saturationMult`` default to a value of 1.
+
+``emissionMult``: Controls the number of particles being emitted by the plume. Lowering can make the plume look thinner but going too low can make the plume looks strange and not contiguous.
+
+``alphaMult``: is a newly added alternative. It controls the alpha transparency of the plume particles. Can be used to make plumes look thinner or stronger. 
+
+``saturationMult``: Use to control the plume saturation. Some plumes will have saturationMult curves within the prefab but saturationMult within the PLUME node will control saturation globally.
+
+
 ### New Plumes added since V12.0.0
 * Cryogenic_LowerAblative_CE
 
@@ -268,7 +277,27 @@ Another very thin Cryogenic booster engine, this is slightly stronger than the S
 		flareScale = 0.02
 		}
 ```
+* Nuclear_SolidCore_LH2
 
+```
+    PLUME
+    {
+        name = Nuclear_SolidCore_LH2
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0
+
+        energy = 1
+        speed = 1
+        emissionMult = 1
+
+        corePosition = 0,0,0
+        coreScale = 0.45
+
+        plumePosition = 0,0,0
+        plumeScale = 0.45
+    }
+```
 ## Legacy Plumes
   
 * Alcolox-Lower-A6  
