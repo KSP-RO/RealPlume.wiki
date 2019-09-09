@@ -164,6 +164,111 @@ Another very thin Cryogenic booster engine, this is slightly stronger than the S
 			}
 ```
 
+
+* Hypergolic_UpperWhite
+
+![](https://i.imgur.com/xGb9AZH.png)![](https://i.imgur.com/9425xY5.png)
+
+```
+    PLUME
+    {
+    name = Hypergolic_UpperWhite
+    transformName = thrustTransform
+    localRotation = 0,0,0
+    localPosition = 0,0,0
+    energy = 1
+    speed = 1
+    emissionMult = 0.5
+
+    corePosition = 0,0,0
+    coreScale = 2
+
+    plumePosition = 0,0,0
+    plumeScale = 1
+    }
+```
+
+* Kerolox_LowerBlaze
+
+![](https://i.imgur.com/iRpFQiL.png)![](https://i.imgur.com/JWNiF1N.png)
+
+```
+		PLUME
+		{
+		name = Kerolox_LowerBlaze
+		transformName = thrustTransform
+		localRotation = 90,0,0
+		localPosition = 0,0,0
+		emissionMult = 1
+		speed = 1
+		energy = 1
+
+		blazePosition = 0,0,0
+		blazeScale = 1.1
+
+		plumePosition = 0,0,0
+		plumeScale = 1.1
+
+		streamPosition =0,0,0
+		streamScale = 0.8
+
+		flarePosition = 0,1.2,0
+		flareScale = 0.1
+		}
+```
+
+* Kerolox_LowerIbis
+
+![](https://i.imgur.com/sV2HQpo.png)![](https://i.imgur.com/KKVPzXs.png)
+
+```
+    PLUME
+    {
+    name = Kerolox_LowerIbis
+    transformName = thrustTransform
+    localRotation = 0,0,0
+    localPosition = 0,0,0
+    emissionMult = 1
+    speed = 1
+    energy = 1
+
+    lampPosition = 0,0,0
+    lampScale = 0.5
+
+    plumePosition = 0,0,0
+    plumeScale = 0.4
+
+    flarePosition = 0,0,0.3
+    flareScale = 0.04
+
+    }
+```
+
+* Kerolox_UpperEagle
+
+![](https://i.imgur.com/o1ZLAjX.png)![](https://i.imgur.com/iQMKES0.png)
+```
+		PLUME
+		{
+		name = Kerolox_UpperEagle
+		transformName = thrustTransform
+		localRotation = 90,0,0
+		localPosition = 0,0,0
+		emissionMult = 1.5
+                energy = 1
+                speed = 1
+
+		blazePosition = 0,0,0
+		blazeScale = 0.2
+
+		plumePosition = 0,-0.05,0
+		plumeScale = 0.2
+
+		flarePosition = 0,0,0
+		flareScale = 0.02
+		}
+```
+
 ## Legacy Plumes
   
 * Alcolox-Lower-A6  
@@ -298,29 +403,6 @@ Another very thin Cryogenic booster engine, this is slightly stronger than the S
         fixedScale = 0.7
         energy = 1
         speed = 1
-    }
-```
-
-* Hypergolic_UpperWhite
-
-![](https://i.imgur.com/xGb9AZH.png)![](https://i.imgur.com/9425xY5.png)
-
-```
-    PLUME
-    {
-    name = Hypergolic_UpperWhite
-    transformName = thrustTransform
-    localRotation = 0,0,0
-    localPosition = 0,0,0
-    energy = 1
-    speed = 1
-    emissionMult = 0.5
-
-    corePosition = 0,0,0
-    coreScale = 2
-
-    plumePosition = 0,0,0
-    plumeScale = 1
     }
 ```
 
@@ -470,86 +552,6 @@ add config from FASA
     }
 ```
 
-* Kerolox_LowerBlaze
-
-![](https://i.imgur.com/iRpFQiL.png)![](https://i.imgur.com/JWNiF1N.png)
-
-```
-		PLUME
-		{
-		name = Kerolox_LowerBlaze
-		transformName = thrustTransform
-		localRotation = 90,0,0
-		localPosition = 0,0,0
-		emissionMult = 1
-		speed = 1
-		energy = 1
-
-		blazePosition = 0,0,0
-		blazeScale = 1.1
-
-		plumePosition = 0,0,0
-		plumeScale = 1.1
-
-		streamPosition =0,0,0
-		streamScale = 0.8
-
-		flarePosition = 0,1.2,0
-		flareScale = 0.1
-		}
-```
-
-* Kerolox_LowerIbis
-
-![](https://i.imgur.com/sV2HQpo.png)![](https://i.imgur.com/KKVPzXs.png)
-
-```
-    PLUME
-    {
-    name = Kerolox_LowerIbis
-    transformName = thrustTransform
-    localRotation = 0,0,0
-    localPosition = 0,0,0
-    emissionMult = 1
-    speed = 1
-    energy = 1
-
-    lampPosition = 0,0,0
-    lampScale = 0.5
-
-    plumePosition = 0,0,0
-    plumeScale = 0.4
-
-    flarePosition = 0,0,0.3
-    flareScale = 0.04
-
-    }
-```
-
-* Kerolox_UpperEagle
-
-![](https://i.imgur.com/o1ZLAjX.png)![](https://i.imgur.com/iQMKES0.png)
-```
-		PLUME
-		{
-		name = Kerolox_UpperEagle
-		transformName = thrustTransform
-		localRotation = 90,0,0
-		localPosition = 0,0,0
-		emissionMult = 1.5
-                energy = 1
-                speed = 1
-
-		blazePosition = 0,0,0
-		blazeScale = 0.2
-
-		plumePosition = 0,-0.05,0
-		plumeScale = 0.2
-
-		flarePosition = 0,0,0
-		flareScale = 0.02
-		}
-```
 * Kerolox-Lower  
 ![Imgur](http://i.imgur.com/a9PQFyA.png)![Imgur](http://i.imgur.com/emyQguG.png)  
 ```
