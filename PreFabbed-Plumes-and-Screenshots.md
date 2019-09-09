@@ -279,7 +279,10 @@ Another very thin Cryogenic booster engine, this is slightly stronger than the S
 		flareScale = 0.02
 		}
 ```
+
 * Nuclear_SolidCore_LH2
+
+This is meant for Liquid Hydrogen powered nuclear engines with a solid core. It can be assumed that LiquidFuel engines like the stock NERV are inspired by LH2 nukes so its appropriate to use this for LF fueled nukes.
 
 ```
     PLUME
@@ -300,6 +303,79 @@ Another very thin Cryogenic booster engine, this is slightly stronger than the S
         plumeScale = 0.45
     }
 ```
+
+* Nuclear_SolidCore_LOX
+
+This is meant for Liquid hydrogen nukes that are Ox augmented using a solid reactor core. For instance the Kerbal Atomics Neptune in LOX mode.
+
+```
+PLUME
+{
+    name = Nuclear_SolidCore_LOX
+    transformName = thrustTransform
+    localRotation = 0,0,0
+    localPosition = 0,0,0
+
+    energy = 1
+    speed = 1
+    emissionMult = 1
+
+    corePosition = 0,0,0
+    coreScale = 0.4
+
+    plumePosition = 0,0,0
+    plumeScale = 0.4
+}
+```
+
+* Nuclear_GasCore_LH2
+
+Plume for liquid hydrogen powered nuclear engines with a closed cycle gas core reactor
+
+```
+PLUME
+{
+    name = Nuclear_GasCore_LH2
+    transformName = thrustTransform
+    localRotation = 0,0,0
+    localPosition = 0,0,-2.8
+
+    energy = 1
+    speed = 1
+    emissionMult = 1
+
+    corePosition = 0,0,0
+    coreScale = 2.2
+
+    plumePosition = 0,0,0
+    plumeScale = 0.8
+}
+```
+
+* Nuclear_GasCore_Open_LH2
+
+Plume for liquid hydrogen powered nuclear engines with an OPEN cycle gas core reactor x_x
+
+```
+PLUME
+{
+    name = Nuclear_GasCore_Open_LH2
+    transformName = fxTransformPlume
+    localRotation = 0,0,0
+    localPosition = 0,0,-2.8
+
+    energy = 1
+    speed = 1
+    emissionMult = 1
+
+    corePosition = 0,0,0
+    coreScale = 1
+
+    plumePosition = 0,0,0
+    plumeScale = 1
+}
+```
+
 ## Legacy Plumes
   
 * Alcolox-Lower-A6  
