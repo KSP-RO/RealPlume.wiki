@@ -56,6 +56,8 @@ This section contains some preview screenshots and sample configs. Note that ALL
 
 ``saturationMult``: Use to control the plume saturation. Some plumes will have saturationMult curves within the prefab but saturationMult within the PLUME node will control saturation globally.
 
+Note that many of the new plumes added in v12.0.0 onwards may have new parameters to control individual plume effects such as ``corePosition`` ``fumePosition`` ``blazeScale`` and so on. Its always a good idea to refer to the sample configs below.
+
 
 ### New Plumes added since V12.0.0
 * Cryogenic_LowerAblative_CE
