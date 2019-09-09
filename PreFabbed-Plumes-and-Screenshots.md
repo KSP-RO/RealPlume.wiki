@@ -79,7 +79,7 @@ Based on the RS68, this is suitable for a hydrolox booster engine with an ablati
 
 A very thin and whispy plume suitable for a very clean burning engine with a very transparent plume. No flare effect so best used if the engine has a nice emmisive on the inside of the engine bell.
 
-![](https://i.imgur.com/2xxCJ9J.png)![](https://i.imgur.com/fOHWHYd.png)
+![](https://i.imgur.com/2xxCJ9J.png)![](https://i.imgur.com/fOHWHYd.png)![](https://i.imgur.com/f7DkTEB.png)
 
 ```
       PLUME
@@ -104,7 +104,7 @@ A very thin and whispy plume suitable for a very clean burning engine with a ver
 ```
 * Cryogenic_LowerRed_CE
 
-![](https://i.imgur.com/GoZw6xp.png)![](https://i.imgur.com/jL1qkEf.png)
+![](https://i.imgur.com/GoZw6xp.png)![](https://i.imgur.com/jL1qkEf.png)![](https://i.imgur.com/mDjjden.png)
 
 Another very thin Cryogenic booster engine, this is slightly stronger than the SSME one. The red colour implies a slightly more Oxidiser rich mixture. Dual shock cones fade out one after the other.
 
