@@ -52,7 +52,7 @@ This section contains some preview screenshots and sample configs. Note that ALL
 
 ``emissionMult``: Controls the number of particles being emitted by the plume. Lowering can make the plume look thinner but going too low can make the plume looks strange and not contiguous.
 
-``alphaMult``: is a newly added alternative. It controls the alpha transparency of the plume particles. Can be used to make plumes look thinner or stronger. 
+``alphaMult``: is a newly added alternative. It controls the alpha transparency of the plume particles. Can be used to make plumes look thinner or stronger. Recommend making use of this with multi nozzle engine clusters so that the plume looks discrete and not a big blown out blob.
 
 ``saturationMult``: Use to control the plume saturation. Some plumes will have saturationMult curves within the prefab but saturationMult within the PLUME node will control saturation globally.
 
