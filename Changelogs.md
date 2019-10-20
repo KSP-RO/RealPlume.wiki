@@ -1,6 +1,7 @@
 # RealPlume V13.0.0
 New additions
 
+- Update for KSP 1.8.x
 - Kerolox NK33 plume (aimed at clusters like Tantares N1 1st stage)
 - Hypergolic Vernier Red plume
 - Upload new effects by me (Zorg, BY-NC-SA 4.0)
