@@ -18,4 +18,5 @@ Fixes
 - Update expansion behaviour of hypergolic upper red and hypergolic upper yellow
 - fix audio file patch in Cryogenic_upperBlue_CE
 - boost volume for nuclear solid core plumes
+- fix engage audio scaling for several prefabs
 - Update cryogenic lower ablative plume 
