@@ -1,0 +1,21 @@
+# RealPlume V13.0.0
+New additions
+
+- Kerolox NK33 plume (aimed at clusters like Tantares N1 1st stage)
+- Hypergolic Vernier Red plume
+- Upload new effects by me (Zorg, BY-NC-SA 4.0)
+- New methalox lower shock plume (multi segmented plume with realistic shock diamonds)
+- Add hypergolic lower orange shock plume (multi segmented plume with realistic shock diamonds)
+- Hypergolic upper orange plume
+- Hypergolic vernier orange plume
+- Cryogenic orange vernier plume
+
+Breaking change
+- Replace methalox upper entirely with new FX. Any configs using Methalox_Upper need to be rewritten. (already done on realplume stock side)
+
+Fixes
+- Add decluster and emit on update to legacy hydrolox plumes
+- Update expansion behaviour of hypergolic upper red and hypergolic upper yellow
+- fix audio file patch in Cryogenic_upperBlue_CE
+- boost volume for nuclear solid core plumes
+- Update cryogenic lower ablative plume 
