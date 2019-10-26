@@ -1,5 +1,11 @@
 # RealPlume V13.0.1
-- Fixes for Kerolox_lowerNk33
+- path fixes for Kerolox_lowerNk33
+- change some start up sounds
+- add emissionMult to cryogenic_upperBlue_ce
+- add missing alphaMult and saturationMult to cryoengines derived plumes where relavant
+- tweak shock cones on cryogenic_lowerRed_ce
+- change running sounds for methalox plumes
+- correct float curve errors
 
 # RealPlume V13.0.0
 New additions
