@@ -62,6 +62,8 @@ This section contains some preview screenshots and sample configs. Note that ALL
 
 Note that many of the new plumes added in v12.0.0 onwards may have new parameters to control individual plume effects such as ``corePosition`` ``fumePosition`` ``blazeScale`` and so on. Its always a good idea to refer to the sample configs below.
 
+
+
 * Cryogenic_UpperBlue
 A Subltle and thin vacuum Hydrolox plume for vacuum engines like the RL-10.
 
@@ -86,6 +88,64 @@ A Subltle and thin vacuum Hydrolox plume for vacuum engines like the RL-10.
 ```
 ![](https://i.imgur.com/6Q5IBsyl.png)
 
+
+* A More Energetic looking Cryogenic_UpperBlue, This requires More advanced editing.
+```
+@PART[SSTU-SC-ENG-J-2X]:NEEDS[RealPlume]:BEFORE[RealPlume]
+{
+    PLUME
+    {
+        name = Cryogenic_UpperBlue_CE
+        transformName = J-2X-ThrustTransform
+	emissionMult = 3
+        energy = 2.5
+        speed = 1
+	alphaMult = 2
+
+	plumePosition = 0,0,2.1
+	plumeScale = 0.8
+	plume2Scale = 2
+	
+	corePosition = 0,0,2.1
+	coreScale = 1.7
+
+    }
+	@MODULE[ModuleEngines*]
+	{
+        	%powerEffectName = Cryogenic_UpperBlue_CE
+	}
+}
+```
+* Part 2 of code
+```
+{
+	@EFFECTS
+    	{
+        	@Cryogenic_UpperBlue_CE
+        	{
+			@MODEL_MULTI_SHURIKEN_PERSIST[Cryogenic_UpperBlue_CE-core]
+			{
+				%sizeClamp = 99
+				%emissionMult = 2
+				%alphaMult = 2
+			}
+			@MODEL_MULTI_SHURIKEN_PERSIST[Cryogenic_UpperBlue_CE-plume]
+			{
+				%sizeClamp = 99
+				%emissionMult = 1.5
+				%alphaMult = 4
+			}
+			@MODEL_MULTI_SHURIKEN_PERSIST[Cryogenic_UpperBlue_CE-plume2]
+			{
+				%sizeClamp = 99
+				%alphaMult = 4
+				%emissionMult = 2
+			}
+		}
+	}
+}
+```
+![](https://imgur.com/53xCIRS)![](https://imgur.com/yxaa3G4)
 
 * Cryogenic_LowerAblative_CE
 Based on the RS68, this is suitable for a hydrolox booster engine with an ablative nozzle.
