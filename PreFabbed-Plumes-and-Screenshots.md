@@ -62,10 +62,32 @@ This section contains some preview screenshots and sample configs. Note that ALL
 
 Note that many of the new plumes added in v12.0.0 onwards may have new parameters to control individual plume effects such as ``corePosition`` ``fumePosition`` ``blazeScale`` and so on. Its always a good idea to refer to the sample configs below.
 
+* Cryogenic_UpperBlue
+A Subltle and thin vacuum Hydrolox plume for vacuum engines like the RL-10.
 
-### New Plumes added since V12.0.0
+```
+ PLUME
+    {
+        name = Cryogenic_UpperBlue_CE
+        transformName = J-2X-ThrustTransform
+	emissionMult = 1
+        energy = 2.5
+        speed = 1
+	alphaMult = 1
+
+	plumePosition = 0,0,2.1
+	plumeScale = 0.8
+	plume2Scale = 2
+	
+	corePosition = 0,0,2.1
+	coreScale = 1.7
+
+    }
+```
+![](https://https://i.imgur.com/6Q5IBsyl.png)
+
+
 * Cryogenic_LowerAblative_CE
-
 Based on the RS68, this is suitable for a hydrolox booster engine with an ablative nozzle.
 ```
       PLUME
