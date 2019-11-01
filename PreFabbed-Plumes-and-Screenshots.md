@@ -84,7 +84,7 @@ A Subltle and thin vacuum Hydrolox plume for vacuum engines like the RL-10.
 
     }
 ```
-![](https://https://i.imgur.com/6Q5IBsyl.png)
+![](https://i.imgur.com/6Q5IBsyl.png)
 
 
 * Cryogenic_LowerAblative_CE
