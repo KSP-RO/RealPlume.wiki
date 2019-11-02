@@ -62,6 +62,26 @@ This section contains some preview screenshots and sample configs. Note that ALL
 
 Note that many of the new plumes added in v12.0.0 onwards may have new parameters to control individual plume effects such as ``corePosition`` ``fumePosition`` ``blazeScale`` and so on. Its always a good idea to refer to the sample configs below.
 
+* Hydrolox_LowerBlaze, Energetic
+A Incredibly Energiticly looking for people who like some Energetic plumes. Requires Very advanced editing.
+
+  <details>
+    <summary><small>nested</small> stuff</summary><p>
+<!-- alternative placement of p shown above -->
+
+* list
+* with
+
+ 1. nested
+ 1. items
+
+    ```java
+    // including code
+    ```
+ 1. blocks
+
+  </p></details>
+</p></details>
 
 
 * Cryogenic_UpperBlue
