@@ -68,8 +68,8 @@ A good way to learn Realplume code is to look at the Realplume forums.
 
 <details> 
   <summary> Plume Code </summary>
-   ```
-   @PART[SSTU-SC-ENG-M-1SL]:NEEDS[RealPlume]:AFTER[zRealPlume]
+```
+@PART[SSTU-SC-ENG-M-1SL]:NEEDS[RealPlume]:AFTER[zRealPlume]
 {
  %EFFECTS
  {
@@ -299,7 +299,7 @@ A good way to learn Realplume code is to look at the Realplume forums.
       }
    }
 }
-   ```
+```
 </details>
 
 * Cryogenic_UpperBlue
