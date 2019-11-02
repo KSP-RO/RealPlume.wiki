@@ -67,7 +67,7 @@ A Incredibly Energiticly looking for people who like some Energetic plumes. Requ
 A good way to learn Realplume code is to look at the Realplume forums.
 
 <details> 
-  <summary>Q1: Plume Code </summary>
+  <summary> Plume Code </summary>
    ```
    @PART[SSTU-SC-ENG-M-1SL]:NEEDS[RealPlume]:AFTER[zRealPlume]
 {
