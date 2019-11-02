@@ -62,7 +62,7 @@ This section contains some preview screenshots and sample configs. Note that ALL
 
 Note that many of the new plumes added in v12.0.0 onwards may have new parameters to control individual plume effects such as ``corePosition`` ``fumePosition`` ``blazeScale`` and so on. Its always a good idea to refer to the sample configs below.
 
-#Hydrolox_LowerBlaze, Energetic
+* Hydrolox_LowerBlaze, Energetic
 
 
 A Incredibly Energiticly looking for people who like some Energetic plumes. Requires Very advanced editing.
