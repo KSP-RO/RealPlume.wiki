@@ -66,20 +66,7 @@ Note that many of the new plumes added in v12.0.0 onwards may have new parameter
 A Incredibly Energiticly looking for people who like some Energetic plumes. Requires Very advanced editing.
 
   <details>
-    <summary><small>nested</small> stuff</summary><p>
-<!-- alternative placement of p shown above -->
-
-* list
-* with
-
- 1. nested
- 1. items
-
-    ```java
-    // including code
-    ```
- 1. blocks
-
+   <summary><small>nested</small> stuff</summary><p>
   </p></details>
 </p></details>
 
