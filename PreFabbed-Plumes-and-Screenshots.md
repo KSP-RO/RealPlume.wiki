@@ -66,6 +66,9 @@ Note that many of the new plumes added in v12.0.0 onwards may have new parameter
 A Incredibly Energiticly looking for people who like some Energetic plumes. Requires Very advanced editing.
 A good way to learn Realplume code is to look at the Realplume forums.
 
+![](https://i.imgur.com/0IoXUlu.png)![](https://i.imgur.com/GG7EvNh.png)
+![](https://i.imgur.com/KmtyKkW.png)
+
 <details> 
   <summary> Plume Code </summary>
 <p>
