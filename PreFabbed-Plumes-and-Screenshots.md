@@ -64,10 +64,242 @@ Note that many of the new plumes added in v12.0.0 onwards may have new parameter
 
 * Hydrolox_LowerBlaze, Energetic
 A Incredibly Energiticly looking for people who like some Energetic plumes. Requires Very advanced editing.
+A good way to learn Realplume code is to look at the Realplume forums.
 
 <details> 
-  <summary>Q1: What is the best Language in the World? </summary>
-   A1: JavaScript 
+  <summary>Q1: Plume Code </summary>
+   ```
+   @PART[SSTU-SC-ENG-M-1SL]:NEEDS[RealPlume]:AFTER[zRealPlume]
+{
+ %EFFECTS
+ {
+   %Hydrolox_LowerBlaze
+   {
+     MODEL_MULTI_SHURIKEN_PERSIST
+     {
+	transformName = J-2-ThrustTransform
+	localRotation = 0,0,0
+	localPosition = 0,0,1.5
+	fixedScale = 4
+	energy = 2.4
+	speed = 1
+	emissionMult = 1
+	alphaMult = 2
+	saturationMult = 1
+	name = Hydrolox_LowerBlaze-blaze
+	modelName = RealPlume/Jade_FX/Engines/BlueOrigin/hydroSLBlaze
+	fixedEmissions = false
+	sizeClamp = 50
+	randomInitalVelocityOffsetMaxRadius = 2
+	decluster = true
+	emitOnUpdate = true
+	alphaMult
+	{
+	  density = 0.7 0.3
+	  density = 0.19 0.3
+	  density = 0.07 0.24
+	}
+	xyForce
+	{
+	  density = 1 0
+	  density = 0 0
+	}
+	speed
+	{
+	  density = 0.7 1.5
+	  density = 0.52 1.5
+	  density = 0.19 1
+	  density = 0.07 1
+	  density = 0.045 1
+	  density = 0.02 0.7
+	  power = 0.1      0.7
+	  power = 0.2  0.8
+	  power = 1.0   1.0
+	}
+	logGrow
+	{
+ 	  density = 0.7 0
+	  density = 0.52 1
+	  density = 0.19 4
+	  density = 0.07 15
+	  density = 0.045 15
+	  density = 0.02 20
+	}
+	zForce
+	{
+	  density = 0.7 1
+	  density = 0.52 1.01
+	  density = 0.19 1.02
+	  density = 0.07 1.03
+	  density = 0.045 1.04
+	  density = 0.02 1
+	}
+	linGrow
+	{
+	  density = 0.7 1
+	  density = 0.52 1
+	  density = 0.19 4
+	  density = 0.07 5
+	  density = 0.045 6
+	  density = 0.02 7
+	}
+	energy
+	{
+	  density = 0.7 1
+	  density = 0.07 1
+	  density = 0.045 1
+	  density = 0.02 0.7
+	}
+	emission
+	{
+ 	  density = 0.7 2
+ 	  density = 0.52 1.5
+	  density = 0.19 0.5
+ 	  density = 0.07 0.5
+ 	  density = 0.045 0.5
+	  density = 0.02 0.5
+ 	  power = 0.0      0
+	  power = 0.001     0
+	  power = 0.1     0.6
+	  power = 0.2 0.9
+	  power = 1.0  1.5
+	}
+	offset
+	{
+	  density = 0.7 0
+	  density = 0.52 0
+	  density = 0.19 0
+	  density = 0.07 0
+ 	  density = 0.045 0
+	  density = 0.02 0.5
+	}
+      }
+      MODEL_MULTI_SHURIKEN_PERSIST
+      {
+        transformName = J-2-ThrustTransform
+	localRotation = 0,0,0
+	localPosition = 0,0,1.28
+	fixedScale = 1.65
+	emissionMult = 1
+	alphaMult = 2
+	name = Hydrolox_LowerBlaze-flare
+	modelName = RealPlume/Jade_FX/Engines/BlueOrigin/hydroSLLamp
+	sizeClamp = 50
+	randomInitalVelocityOffsetMaxRadius = 0
+	decluster = true
+	emitOnUpdate = true
+	energy = 0.5
+	speed = 0.5
+	emission
+	{
+	  power = 0.0      0
+ 	  power = 0.001     0.5
+	  power = 0.1     0.6
+	  power = 0.2 0.7
+	  power = 1.0  1.5
+	}
+      }
+      MODEL_MULTI_SHURIKEN_PERSIST
+      {
+	transformName = J-2-ThrustTransform
+	localRotation = 0,0,0
+	localPosition = 0,0,2
+	fixedScale = 3.7
+	energy = 2.4
+	speed = 1
+	emissionMult = 1
+	alphaMult = 2
+	saturationMult = 1
+	name = Hydrolox_LowerBlaze-plume
+	modelName = RealPlume/Jade_FX/Engines/Turbine/afterburnJ58Outer
+	fixedEmissions = false
+	sizeClamp = 50
+	decluster = true
+	emitOnUpdate = true
+	alphaMult
+	{
+	  density = 0.7 0.5
+	  density = 0.19 0.5
+	  density = 0.07 0.24
+	}
+	xyForce
+	{
+	  density = 1 0
+	  density = 0 0
+	}
+	speed
+	{
+	  density = 0.7 1.5
+	  density = 0.52 1.5
+	  density = 0.19 1
+ 	  density = 0.07 1
+	  density = 0.045 1
+	  density = 0.02 0.7
+	  power = 0.1      0.7
+	  power = 0.2  0.8
+	  power = 1.0   1.0
+	}
+	logGrow
+	{
+	  density = 0.7 0
+	  density = 0.52 1
+	  density = 0.19 4
+	  density = 0.07 15
+	  density = 0.045 15
+	  density = 0.02 30
+	}
+	zForce
+	{
+	  density = 0.7 1
+ 	  density = 0.52 1.01
+	  density = 0.19 1.02
+ 	  density = 0.07 1.03
+ 	  density = 0.045 1.04
+ 	  density = 0.02 1
+	}	
+	linGrow
+	{
+	  density = 0.7 1
+	  density = 0.52 1
+	  density = 0.19 4
+	  density = 0.07 5
+	  density = 0.045 8
+	  density = 0.02 13
+	}
+	energy
+	{
+	  density = 0.7 1
+	  density = 0.07 1
+	  density = 0.045 1
+	  density = 0.02 0.7
+	}
+	emission
+	{
+	  density = 0.7 2
+	  density = 0.52 1.5
+	  density = 0.19 0.5
+ 	  density = 0.07 0.5
+	  density = 0.045 0.5
+	  density = 0.02 0.5
+	  power = 0.0      0
+	  power = 0.001     0
+	  power = 0.1     0.6
+	  power = 0.2 0.9
+	  power = 1.0  1.5
+	}
+	offset
+	{
+	  density = 0.7 0
+	  density = 0.52 0
+	  density = 0.19 0
+	  density = 0.07 0
+	  density = 0.045 0
+	  density = 0.02 0.3
+	}
+      }
+   }
+}
+   ```
 </details>
 
 * Cryogenic_UpperBlue
