@@ -65,11 +65,10 @@ Note that many of the new plumes added in v12.0.0 onwards may have new parameter
 * Hydrolox_LowerBlaze, Energetic
 A Incredibly Energiticly looking for people who like some Energetic plumes. Requires Very advanced editing.
 
-  <details>
-   <summary><small>nested</small> stuff</summary><p>
-  </p></details>
-</p></details>
-
+<details> 
+  <summary>Q1: What is the best Language in the World? </summary>
+   A1: JavaScript 
+</details>
 
 * Cryogenic_UpperBlue
 A Subltle and thin vacuum Hydrolox plume for vacuum engines like the RL-10.
