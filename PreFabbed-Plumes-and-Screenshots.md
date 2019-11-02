@@ -69,6 +69,7 @@ A good way to learn Realplume code is to look at the Realplume forums.
 <details> 
   <summary> Plume Code </summary>
 <p>
+
 ```
 @PART[SSTU-SC-ENG-M-1SL]:NEEDS[RealPlume]:AFTER[zRealPlume]
 {
@@ -301,7 +302,9 @@ A good way to learn Realplume code is to look at the Realplume forums.
    }
 }
 ```
-</p></details>
+
+</p>
+</details>
 
 * Cryogenic_UpperBlue
 A Subltle and thin vacuum Hydrolox plume for vacuum engines like the RL-10.
