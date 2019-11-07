@@ -1,3 +1,9 @@
+# RealPlume V13.1.0
+- Move obsolete plumes to deprecated folder (has no impact on patches, they are not being removed, this is just to make it more obvious what is current).
+- Upload new FX 
+- 2 new kerolox sea level plumes to supersede all previous ones.
+- 1 new kerolox vacuum plume to supersede all previous ones.
+
 # RealPlume V13.0.1
 - path fixes for Kerolox_lowerNk33
 - change some start up sounds
