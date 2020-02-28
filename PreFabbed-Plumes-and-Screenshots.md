@@ -229,7 +229,26 @@ Another very thin Cryogenic booster engine, this is slightly stronger than the S
       plume2Scale = 0.6
       }
 ```
+* Cryogenic_VernierOrange
 
+![](https://imgur.com/FfP2PxQ)![](https://imgur.com/e3b7cNp)
+
+```
+     PLUME
+     {
+        name = Cryogenic_VernierOrange
+        transformName = thrustTransform
+        localRotation = 0,0,0 
+        localPosition = 0,0,0 
+        energy = 1
+        speed = 1
+	emissionMult = 0.5	
+
+        plumePosition = 0,0,1
+	plumeScale = 0.7
+	
+    }
+```
 * Hydrolox_LowerBlaze
 
 ![](https://i.imgur.com/4oMfHBA.png)![](https://i.imgur.com/tzBcf0s.png)
