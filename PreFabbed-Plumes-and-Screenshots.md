@@ -230,8 +230,8 @@ Another very thin Cryogenic booster engine, this is slightly stronger than the S
       }
 ```
 * Cryogenic_VernierOrange
-
-![](https://imgur.com/FfP2PxQ)![](https://imgur.com/e3b7cNp)
+A very wispy, orange plume for Hydrolox turbopump exhaust or verniers
+![](https://i.imgur.com/TVVEhOV.png)![](https://i.imgur.com/qMouFHp.png)
 
 ```
      PLUME
