@@ -151,6 +151,9 @@ A Subltle and thin vacuum Hydrolox plume for vacuum engines like the RL-10.
 ![](https://i.imgur.com/mneQf6g.png)![](https://i.imgur.com/uPeIFZs.png)
 
 * Cryogenic_LowerAblative_CE
+
+![](https://i.imgur.com/HmsTBLG.png)
+
 Based on the RS68, this is suitable for a hydrolox booster engine with an ablative nozzle.
 ```
       PLUME
@@ -231,7 +234,9 @@ Another very thin Cryogenic booster engine, this is slightly stronger than the S
 ```
 * Cryogenic_VernierOrange
 
-![](https://imgur.com/FfP2PxQ)![](https://imgur.com/e3b7cNp)
+![](https://i.imgur.com/TVVEhOV.png)![](https://i.imgur.com/qMouFHp.png)![](https://i.imgur.com/fLgTmsw.png)
+
+A wispy, orange plume, for Hydrolox turbopump exhaust or verniers
 
 ```
      PLUME
