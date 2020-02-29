@@ -319,7 +319,36 @@ A wispy, orange plume, for Hydrolox turbopump exhaust or verniers
 
 			}
 ```
+* Hypergolic_LowerOrangeShock
 
+![](https://i.imgur.com/wCJDFYp.png)![](https://i.imgur.com/SxbLfrl.png)
+A very complex hypergolic plume, with multiple shock cones that fade out with altitude. Good for larger hypergolic boosters.
+
+```
+			PLUME
+			{
+			name = Hypergolic_LowerOrangeShock
+			transformName = thrustTransform
+			localRotation = 0,0,0
+			localPosition = 0,0,0
+			energy = 1
+			speed = 1
+			emissionMult = 0.5
+
+			flarePosition = 0,0,0.8
+			flareScale = 0.5
+                        
+                        plumePosition = 0,0,1
+                        plumeScale = 0.7
+
+			fumePosition = 0,0,1.5
+			fumeScale = 1.0
+
+			blazePosition = 0,0,2.0
+			blazeScale = 1.0
+
+			}
+```
 
 * Hypergolic_UpperWhite
 
