@@ -498,6 +498,33 @@ A Red plume for large hypergolic vacuum engines
 
 ***
 
+* Hypergolic_UpperYellow
+
+![](https://i.imgur.com/96IOPZw.png)![](https://i.imgur.com/8PJamgL.png)
+
+```
+    PLUME
+    {
+    name = Hypergolic_UpperYellow
+    transformName = thrustTransform
+    localRotation = 0,0,0
+    localPosition = 0,0,0
+    energy = 1
+    speed = 1
+
+    flarePosition = 0,0,-0.07
+    flareScale = 0.44
+
+    fumePosition = 0,0,0.745
+    fumeScale = 3.1
+
+    streamPosition = 0,0,0.451
+    streamScale = 1.76
+    }
+```
+
+***
+
 * Kerolox_LowerBlaze
 
 ![](https://i.imgur.com/iRpFQiL.png)![](https://i.imgur.com/JWNiF1N.png)
