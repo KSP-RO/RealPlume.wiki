@@ -356,7 +356,8 @@ A very complex hypergolic plume, with multiple shock cones that fade out with al
 
 * Hypergolic_LowerRed
 
-![](https://i.imgur.com/wCJDFYp.png)![](https://i.imgur.com/SxbLfrl.png)
+![](https://i.imgur.com/9eCmqzb.png)![](https://i.imgur.com/F06fL3w.png)
+
 A very complex hypergolic plume, with multiple shock cones that fade out with altitude. Good for large hypergolic boosters. This one has a more reddish-pinkish tint.
 ```
 			PLUME
@@ -364,22 +365,23 @@ A very complex hypergolic plume, with multiple shock cones that fade out with al
 			name = Hypergolic_LowerRed
 			transformName = thrustTransform
 			localRotation = 0,0,0
-			localPosition = 0,0,0
+			localPosition = 0,0,0.39
+                        fixedScale = 1.56
 			energy = 1
 			speed = 1
-			emissionMult = 0.5
+			emissionMult = 0.75
 
-			flarePosition = 0,0,0.6
-			flareScale = 0.5
+			flarePosition = 0,0,-0.39
+			flareScale = 0.39
                         
-                        plumePosition = 0,0,1
-                        plumeScale = 2.0
+                        plumePosition = 0,0,0.39
+                        plumeScale = 1.95
 
-			fumePosition = 0,0,1
-			fumeScale = 1.0
+			fumePosition = 0,0,0.78
+			fumeScale = 2.34
 
-			blazePosition = 0,0,4
-			blazeScale = 1.0
+			blazePosition = 0,0,1.5
+			blazeScale = 1.95
 
 			}
 ```
