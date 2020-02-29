@@ -356,7 +356,7 @@ A very complex hypergolic plume, with multiple shock cones that fade out with al
 
 * Hypergolic_LowerRed
 
-![](https://i.imgur.com/9eCmqzb.png)![](https://i.imgur.com/F06fL3w.png)
+![](https://i.imgur.com/AU1SvO1.png)![](https://i.imgur.com/6xVDYPy.png)
 
 A very complex hypergolic plume, with multiple shock cones that fade out with altitude. Good for large hypergolic boosters. This one has a more reddish-pinkish tint.
 ```
