@@ -525,6 +525,62 @@ A Red plume for large hypergolic vacuum engines
 
 ***
 
+* Kerolox_LowerAlt
+
+![](https://i.imgur.com/kcSnY8O.png)![](https://i.imgur.com/7xWLsUJ.png)
+
+```
+    PLUME
+    {
+    name = Kerolox_LowerAlt
+    transformName = thrustTransform
+    localRotation = 0,0,0
+    localPosition = 0,0,0
+    emissionMult = 1
+    energy = 1
+    speed = 1
+
+    flarePosition = 0,0,-0.38
+    flareScale = 0.1
+
+    plumePosition = 0,0,0.4817
+    plumeScale = 1.8
+
+    flamePosition = 0,0,0.8
+    flameScale = 1.9
+    }
+```
+
+***
+
+* Kerolox_LowerFlame
+
+![](https://i.imgur.com/mPiBFDN.png)![](https://i.imgur.com/26TPDhW.png)
+
+```
+    PLUME
+    {
+    name = Kerolox_LowerFlame
+    transformName = thrustTransform
+    localRotation = 0,0,0
+    localPosition = 0,0,0
+    emissionMult = 1
+    energy = 1
+    speed = 1
+
+    flarePosition = 0,0,-0.38
+    flareScale = 0.1
+
+    plumePosition = 0,0,0.4817
+    plumeScale = 1.8
+
+    flamePosition = 0,0,0.8
+    flameScale = 1.9
+    }
+```
+
+***
+
 * Kerolox_TurboExhaust
 
 ![](https://i.imgur.com/ypAJbqv.png)![](https://i.imgur.com/aiVqKDE.png)
