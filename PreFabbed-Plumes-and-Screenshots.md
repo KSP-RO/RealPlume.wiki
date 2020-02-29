@@ -9,6 +9,7 @@ This page contains a list of the currently available plumes, by the name to call
 * Cryogenic_VernierOrange
 * Hydrolox_LowerBlaze
 * Hydrolox_UpperBlue
+* Hypergolic_LowerOrangeShock
 * Hypergolic_UpperWhite
 * Kerolox_LowerBlaze
 * Kerolox_LowerIbis
