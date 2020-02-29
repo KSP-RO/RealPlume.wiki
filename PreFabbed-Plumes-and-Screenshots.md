@@ -607,7 +607,6 @@ A simplified plume for better performance with clustered engines
     flameScale = 1.9
     }
 ```
-```
 
 ***
 
