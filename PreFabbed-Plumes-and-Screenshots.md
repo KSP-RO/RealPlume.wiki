@@ -446,7 +446,7 @@ An Orange plume for large hypergolic vacuum engines
 
 * Hypergolic_UpperRed
 
-![](https://i.imgur.com/dZmkC9l.png)![](https://i.imgur.com/qfOG4nZ.png)
+![](https://i.imgur.com/joraOQE.png)![](https://i.imgur.com/8RQNOWN.png)
 
 A Red plume for large hypergolic vacuum engines
 ```
