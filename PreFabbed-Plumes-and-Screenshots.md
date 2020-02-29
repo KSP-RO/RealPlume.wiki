@@ -7,6 +7,7 @@ This page contains a list of the currently available plumes, by the name to call
 * Cryogenic_LowerSSME_CE
 * Cryogenic_LowerRed_CE
 * Hydrolox_LowerBlaze
+* Hydrolox_UpperBlue
 * Hypergolic_UpperWhite
 * Kerolox_LowerBlaze
 * Kerolox_LowerIbis
@@ -68,7 +69,7 @@ Note that many of the new plumes added in v12.0.0 onwards may have new parameter
 </details>
 
 * Cryogenic_UpperBlue
-A Subltle and thin vacuum Hydrolox plume for vacuum engines like the RL-10.
+A Subtle and thin vacuum Hydrolox plume for vacuum engines like the RL-10.
 
 ```
  PLUME
@@ -283,6 +284,36 @@ A wispy, orange plume, for Hydrolox turbopump exhaust or verniers
 
 			blazePosition = 0,0,1
 			blazeScale = 1.8
+
+
+			}
+```
+* Hydrolox_UpperBlue
+
+![](https://i.imgur.com/d6SKTfE.png)![](https://i.imgur.com/mPw9iy0.png)
+
+```
+			PLUME
+			{
+			name = Hydrolox_UpperBlue
+			transformName = thrustTransform
+			localRotation = 0,0,0
+			localPosition = 0,0,0
+			energy = 1
+			speed = 1
+			emissionMult = 0.5
+
+			flarePosition = 0,0,0
+			flareScale = 0.5
+
+			fumePosition = 0,0,0.4
+			fumeScale = 1.0
+
+			streamPosition = 0,0,0.4
+			streamScale = 1.0
+
+			shockconePosition = 0,0,0.8
+			shockconeScale = 1.0
 
 
 			}
