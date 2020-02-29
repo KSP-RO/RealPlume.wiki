@@ -525,89 +525,27 @@ A Red plume for large hypergolic vacuum engines
 
 ***
 
-* Kerolox_LowerBlaze
+* Kerolox_TurboExhaust
 
-![](https://i.imgur.com/iRpFQiL.png)![](https://i.imgur.com/JWNiF1N.png)
-
-```
-		PLUME
-		{
-		name = Kerolox_LowerBlaze
-		transformName = thrustTransform
-		localRotation = 90,0,0
-		localPosition = 0,0,0
-		emissionMult = 1
-		speed = 1
-		energy = 1
-
-		blazePosition = 0,0,0
-		blazeScale = 1.1
-
-		plumePosition = 0,0,0
-		plumeScale = 1.1
-
-		streamPosition =0,0,0
-		streamScale = 0.8
-
-		flarePosition = 0,1.2,0
-		flareScale = 0.1
-		}
-```
-
-***
-
-* Kerolox_LowerIbis
-
-![](https://i.imgur.com/sV2HQpo.png)![](https://i.imgur.com/KKVPzXs.png)
+![](https://i.imgur.com/ypAJbqv.png)![](https://i.imgur.com/aiVqKDE.png)
 
 ```
     PLUME
     {
-    name = Kerolox_LowerIbis
+    name = Kerolox_TurboExhaust
     transformName = thrustTransform
     localRotation = 0,0,0
     localPosition = 0,0,0
-    emissionMult = 1
-    speed = 1
     energy = 1
-
-    lampPosition = 0,0,0
-    lampScale = 0.5
+    speed = 1
 
     plumePosition = 0,0,0
-    plumeScale = 0.4
+    plumeScale = 1
 
-    flarePosition = 0,0,0.3
-    flareScale = 0.04
+    fumePosition = 0,0,0
+    fumeScale = 1
 
     }
-```
-
-***
-
-* Kerolox_UpperEagle
-
-![](https://i.imgur.com/o1ZLAjX.png)![](https://i.imgur.com/iQMKES0.png)
-```
-		PLUME
-		{
-		name = Kerolox_UpperEagle
-		transformName = thrustTransform
-		localRotation = 90,0,0
-		localPosition = 0,0,0
-		emissionMult = 1.5
-                energy = 1
-                speed = 1
-
-		blazePosition = 0,0,0
-		blazeScale = 0.2
-
-		plumePosition = 0,-0.05,0
-		plumeScale = 0.2
-
-		flarePosition = 0,0,0
-		flareScale = 0.02
-		}
 ```
 
 ***
@@ -1039,7 +977,9 @@ add config from FASA
         speed = 1
     }
 ```
+
 * Kerolox-Vernier  
+
 ![Imgur](http://i.imgur.com/lcNaGuS.png)![Imgur](http://i.imgur.com/m7AfLbm.png)  
 ```
     PLUME
@@ -1053,6 +993,88 @@ add config from FASA
         speed = 1
     }
 ```
+
+* Kerolox_LowerBlaze
+
+![](https://i.imgur.com/iRpFQiL.png)![](https://i.imgur.com/JWNiF1N.png)
+
+```
+		PLUME
+		{
+		name = Kerolox_LowerBlaze
+		transformName = thrustTransform
+		localRotation = 90,0,0
+		localPosition = 0,0,0
+		emissionMult = 1
+		speed = 1
+		energy = 1
+
+		blazePosition = 0,0,0
+		blazeScale = 1.1
+
+		plumePosition = 0,0,0
+		plumeScale = 1.1
+
+		streamPosition =0,0,0
+		streamScale = 0.8
+
+		flarePosition = 0,1.2,0
+		flareScale = 0.1
+		}
+```
+
+* Kerolox_LowerIbis
+
+![](https://i.imgur.com/sV2HQpo.png)![](https://i.imgur.com/KKVPzXs.png)
+
+```
+    PLUME
+    {
+    name = Kerolox_LowerIbis
+    transformName = thrustTransform
+    localRotation = 0,0,0
+    localPosition = 0,0,0
+    emissionMult = 1
+    speed = 1
+    energy = 1
+
+    lampPosition = 0,0,0
+    lampScale = 0.5
+
+    plumePosition = 0,0,0
+    plumeScale = 0.4
+
+    flarePosition = 0,0,0.3
+    flareScale = 0.04
+
+    }
+```
+
+* Kerolox_UpperEagle
+
+![](https://i.imgur.com/o1ZLAjX.png)![](https://i.imgur.com/iQMKES0.png)
+```
+		PLUME
+		{
+		name = Kerolox_UpperEagle
+		transformName = thrustTransform
+		localRotation = 90,0,0
+		localPosition = 0,0,0
+		emissionMult = 1.5
+                energy = 1
+                speed = 1
+
+		blazePosition = 0,0,0
+		blazeScale = 0.2
+
+		plumePosition = 0,-0.05,0
+		plumeScale = 0.2
+
+		flarePosition = 0,0,0
+		flareScale = 0.02
+		}
+```
+
 * Solid-Lower 
 ![Imgur](http://i.imgur.com/DdZ1ISv.png)![Imgur](http://i.imgur.com/EWLUwZY.png)  
 ```
