@@ -10,6 +10,7 @@ This page contains a list of the currently available plumes, by the name to call
 * Hydrolox_LowerBlaze
 * Hydrolox_UpperBlue
 * Hypergolic_LowerOrangeShock
+* Hypergolic_LowerRed
 * Hypergolic_UpperWhite
 * Kerolox_LowerBlaze
 * Kerolox_LowerIbis
@@ -305,25 +306,26 @@ A wispy, orange plume, for Hydrolox turbopump exhaust or verniers
 			speed = 1
 			emissionMult = 0.5
 
-			flarePosition = 0,0,0
-			flareScale = 0.5
+			flarePosition = 0,0,-0.2745
+			flareScale = 0.32746
 
-			fumePosition = 0,0,0.4
-			fumeScale = 1.0
+			fumePosition = 0,0,0.8169
+			fumeScale = 1.6373
 
-			streamPosition = 0,0,0.4
-			streamScale = 1.0
+			streamPosition = 0,0,0.38
+			streamScale = 1.5282
 
-			shockconePosition = 0,0,0.8
-			shockconeScale = 1.0
+			shockconePosition = 0,0,2.7817
+			shockconeScale = 1.0915
 
 
 			}
 ```
 * Hypergolic_LowerOrangeShock
 
-![](https://i.imgur.com/wCJDFYp.png)![](https://i.imgur.com/SxbLfrl.png)
-A very complex hypergolic plume, with multiple shock cones that fade out with altitude. Good for larger hypergolic boosters.
+![](https://i.imgur.com/9eCmqzb.png)![](https://i.imgur.com/F06fL3w.png)
+
+A very complex hypergolic plume, with multiple shock cones that fade out with altitude. Good for large hypergolic boosters.
 
 ```
 			PLUME
@@ -331,21 +333,52 @@ A very complex hypergolic plume, with multiple shock cones that fade out with al
 			name = Hypergolic_LowerOrangeShock
 			transformName = thrustTransform
 			localRotation = 0,0,0
+			localPosition = 0,0,0.39
+                        fixedScale = 1.56
+			energy = 1
+			speed = 1
+			emissionMult = 0.75
+
+			flarePosition = 0,0,-0.39
+			flareScale = 0.39
+                        
+                        plumePosition = 0,0,0.39
+                        plumeScale = 1.95
+
+			fumePosition = 0,0,0.78
+			fumeScale = 2.34
+
+			blazePosition = 0,0,1.5
+			blazeScale = 1.95
+
+			}
+```
+
+* Hypergolic_LowerRed
+
+![](https://i.imgur.com/wCJDFYp.png)![](https://i.imgur.com/SxbLfrl.png)
+A very complex hypergolic plume, with multiple shock cones that fade out with altitude. Good for large hypergolic boosters. This one has a more reddish-pinkish tint.
+```
+			PLUME
+			{
+			name = Hypergolic_LowerRed
+			transformName = thrustTransform
+			localRotation = 0,0,0
 			localPosition = 0,0,0
 			energy = 1
 			speed = 1
 			emissionMult = 0.5
 
-			flarePosition = 0,0,0.8
+			flarePosition = 0,0,0.6
 			flareScale = 0.5
                         
                         plumePosition = 0,0,1
-                        plumeScale = 0.7
+                        plumeScale = 2.0
 
-			fumePosition = 0,0,1.5
+			fumePosition = 0,0,1
 			fumeScale = 1.0
 
-			blazePosition = 0,0,2.0
+			blazePosition = 0,0,4
 			blazeScale = 1.0
 
 			}
