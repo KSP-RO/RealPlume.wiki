@@ -448,7 +448,7 @@ An Orange plume for large hypergolic vacuum engines
 
 ![](https://i.imgur.com/dZmkC9l.png)![](https://i.imgur.com/qfOG4nZ.png)
 
-An Orange plume for large hypergolic vacuum engines
+A Red plume for large hypergolic vacuum engines
 ```
 			PLUME
 			{
