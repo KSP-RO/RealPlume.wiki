@@ -97,8 +97,6 @@ A Subtle and thin vacuum Hydrolox plume for vacuum engines like the RL-10.
     }
 ```
 
-***
-
 ![](https://i.imgur.com/6Q5IBsyl.png)
 
 
