@@ -6,6 +6,7 @@ This page contains a list of the currently available plumes, by the name to call
 * Cryogenic_Lower_Ablative_CE
 * Cryogenic_LowerSSME_CE
 * Cryogenic_LowerRed_CE
+* Cryogenic_VernierOrange
 * Hydrolox_LowerBlaze
 * Hydrolox_UpperBlue
 * Hypergolic_UpperWhite
