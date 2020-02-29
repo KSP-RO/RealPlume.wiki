@@ -71,6 +71,8 @@ Note that many of the new plumes added in v12.0.0 onwards may have new parameter
 </p>
 </details>
 
+***
+
 * Cryogenic_UpperBlue
 A Subtle and thin vacuum Hydrolox plume for vacuum engines like the RL-10.
 
@@ -93,6 +95,9 @@ A Subtle and thin vacuum Hydrolox plume for vacuum engines like the RL-10.
 
     }
 ```
+
+***
+
 ![](https://i.imgur.com/6Q5IBsyl.png)
 
 
@@ -154,6 +159,8 @@ A Subtle and thin vacuum Hydrolox plume for vacuum engines like the RL-10.
 ```
 ![](https://i.imgur.com/mneQf6g.png)![](https://i.imgur.com/uPeIFZs.png)
 
+***
+
 * Cryogenic_LowerAblative_CE
 
 ![](https://i.imgur.com/HmsTBLG.png)
@@ -182,6 +189,9 @@ Based on the RS68, this is suitable for a hydrolox booster engine with an ablati
 
       }
 ```
+
+***
+
 * Cryogenic_LowerSSME_CE
 
 A very thin and whispy plume suitable for a very clean burning engine with a very transparent plume. No flare effect so best used if the engine has a nice emmisive on the inside of the engine bell.
@@ -209,6 +219,9 @@ A very thin and whispy plume suitable for a very clean burning engine with a ver
       plume2Scale = 0.6
       }
 ```
+
+***
+
 * Cryogenic_LowerRed_CE
 
 ![](https://i.imgur.com/GoZw6xp.png)![](https://i.imgur.com/jL1qkEf.png)![](https://i.imgur.com/mDjjden.png)
@@ -236,6 +249,9 @@ Another very thin Cryogenic booster engine, this is slightly stronger than the S
       plume2Scale = 0.6
       }
 ```
+
+***
+
 * Cryogenic_VernierOrange
 
 ![](https://i.imgur.com/TVVEhOV.png)![](https://i.imgur.com/qMouFHp.png)![](https://i.imgur.com/fLgTmsw.png)
@@ -258,6 +274,9 @@ A wispy, orange plume, for Hydrolox turbopump exhaust or verniers
 	
     }
 ```
+
+***
+
 * Hydrolox_LowerBlaze
 
 ![](https://i.imgur.com/4oMfHBA.png)![](https://i.imgur.com/tzBcf0s.png)
@@ -291,6 +310,9 @@ A wispy, orange plume, for Hydrolox turbopump exhaust or verniers
 
 			}
 ```
+
+***
+
 * Hydrolox_UpperBlue
 
 ![](https://i.imgur.com/d6SKTfE.png)![](https://i.imgur.com/mPw9iy0.png)
@@ -321,6 +343,9 @@ A wispy, orange plume, for Hydrolox turbopump exhaust or verniers
 
 			}
 ```
+
+***
+
 * Hypergolic_LowerOrangeShock
 
 ![](https://i.imgur.com/9eCmqzb.png)![](https://i.imgur.com/F06fL3w.png)
@@ -354,6 +379,8 @@ A very complex hypergolic plume, with multiple shock cones that fade out with al
 			}
 ```
 
+***
+
 * Hypergolic_LowerRed
 
 ![](https://i.imgur.com/AU1SvO1.png)![](https://i.imgur.com/6xVDYPy.png)
@@ -386,6 +413,8 @@ A very complex hypergolic plume, with multiple shock cones that fade out with al
 			}
 ```
 
+***
+
 * Hypergolic_UpperWhite
 
 ![](https://i.imgur.com/xGb9AZH.png)![](https://i.imgur.com/9425xY5.png)
@@ -408,6 +437,8 @@ A very complex hypergolic plume, with multiple shock cones that fade out with al
     plumeScale = 1
     }
 ```
+
+***
 
 * Kerolox_LowerBlaze
 
@@ -438,6 +469,8 @@ A very complex hypergolic plume, with multiple shock cones that fade out with al
 		}
 ```
 
+***
+
 * Kerolox_LowerIbis
 
 ![](https://i.imgur.com/sV2HQpo.png)![](https://i.imgur.com/KKVPzXs.png)
@@ -465,6 +498,8 @@ A very complex hypergolic plume, with multiple shock cones that fade out with al
     }
 ```
 
+***
+
 * Kerolox_UpperEagle
 
 ![](https://i.imgur.com/o1ZLAjX.png)![](https://i.imgur.com/iQMKES0.png)
@@ -490,6 +525,8 @@ A very complex hypergolic plume, with multiple shock cones that fade out with al
 		}
 ```
 
+***
+
 * Nuclear_SolidCore_LH2
 
 This is meant for Liquid Hydrogen powered nuclear engines with a solid core. It can be assumed that LiquidFuel engines like the stock NERV are inspired by LH2 nukes so its appropriate to use this for LF fueled nukes.
@@ -513,6 +550,8 @@ This is meant for Liquid Hydrogen powered nuclear engines with a solid core. It 
         plumeScale = 0.45
     }
 ```
+
+***
 
 * Nuclear_SolidCore_LOX
 
@@ -538,6 +577,8 @@ PLUME
 }
 ```
 
+***
+
 * Nuclear_GasCore_LH2
 
 Plume for liquid hydrogen powered nuclear engines with a closed cycle gas core reactor
@@ -561,6 +602,8 @@ PLUME
     plumeScale = 0.8
 }
 ```
+
+***
 
 * Nuclear_GasCore_Open_LH2
 
