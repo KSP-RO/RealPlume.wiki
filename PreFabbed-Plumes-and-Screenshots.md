@@ -11,6 +11,7 @@ This page contains a list of the currently available plumes, by the name to call
 * Hydrolox_UpperBlue
 * Hypergolic_LowerOrangeShock
 * Hypergolic_LowerRed
+* Hypergolic_UpperOrange
 * Hypergolic_UpperWhite
 * Kerolox_LowerBlaze
 * Kerolox_LowerIbis
@@ -409,6 +410,36 @@ A very complex hypergolic plume, with multiple shock cones that fade out with al
 
 			blazePosition = 0,0,1.5
 			blazeScale = 1.95
+
+			}
+```
+
+***
+
+* Hypergolic_UpperOrange
+
+![](https://i.imgur.com/dZmkC9l.png)![](https://i.imgur.com/qfOG4nZ.png)
+
+An Orange plume for large hypergolic vacuum engines
+```
+			PLUME
+			{
+			name = Hypergolic_LowerRed
+			transformName = thrustTransform
+			localRotation = 0,0,0
+			localPosition = 0,0,0
+                        fixedScale = 1
+			energy = 1
+			speed = 1
+
+			flarePosition = 0,0,-0.5
+			flareScale = 0.37
+                        
+                        plumePosition = 0,0,0.321
+                        plumeScale = 1.76
+
+			fumePosition = 0,0,1.445
+			fumeScale = 3.1
 
 			}
 ```
