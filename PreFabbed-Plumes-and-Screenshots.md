@@ -1,26 +1,30 @@
 # PreFabbed Plumes and Screenshots  
 This page contains a list of the currently available plumes, by the name to call out in your part config.    
 
-## Hydrolox Plumes
+### Hydrolox Plumes
 * Cryogenic_Lower_Ablative_CE
 * Cryogenic_LowerSSME_CE
 * Cryogenic_LowerRed_CE
 * Cryogenic_VernierOrange
 * Hydrolox_LowerBlaze
 * Hydrolox_UpperBlue
-## Hypergolic Plumes
+### Hypergolic Plumes
 * Hypergolic_LowerOrangeShock
 * Hypergolic_LowerRed
 * Hypergolic_UpperOrange
 * Hypergolic_UpperRed
 * Hypergolic_UpperWhite
-## Kerolox Plumes
+### Kerolox Plumes
 * Kerolox_LowerAlt
 * Kerolox_LowerBlaze
 * Kerolox_LowerNK33
 * Kerolox_TurboExhaust
 * Kerolox_VernierEagle
-## Other Plumes
+### Methalox Plumes
+* Methalox_Lower
+* Methalox_LowerShock
+* Methalox_Upper
+### Other Plumes
 * Nuclear_GasCore_LH2
 * Nuclear_GasCore_Open_LH2
 * Nuclear_SolidCore_LH2
@@ -49,6 +53,7 @@ This page contains a list of the currently available plumes, by the name to call
 * Ion-Krypton-Hall
 * Ion-Xenon-Gridded
 * Ion-Xenon-Hall
+* Kerlox-Exhaust
 * Kerolox-Lower 
 * Kerolox-Lower-F1 
 * Kerolox-Upper
@@ -681,7 +686,101 @@ A simplified plume for better performance with clustered engines
     plumeScale = 1.5
     }
 ```
+### Methalox Plumes
 
+* Methalox_Lower
+
+![](https://i.imgur.com/DNfW41u.png)![](https://i.imgur.com/lEsp1T5.png)
+
+```
+PLUME
+{
+        name = Methalox_Lower
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0
+        energy = 1
+        speed = 1
+        emissionMult = 1
+        alphaMult = 1
+
+        corePosition = 0,0,0
+        coreScale = 1
+
+        plumePosition = 0,0,0
+        plumeScale = 1
+
+        plume2Scale = 1
+
+        plume3Scale = 1
+}
+```
+
+***
+
+* Methalox_LowerShock
+
+![](https://i.imgur.com/DR66ZSJ.png)![](https://i.imgur.com/YX6hfix.png)
+
+```
+PLUME
+{
+        name = Methalox_LowerShock
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0.2
+        fixedScale = 0.8
+        energy = 1
+        speed = 1
+        emissionMult = 0.5
+        alphaMult = 1
+
+        flarePosition = 0,0,-0.55
+        flareScale = 0.35
+
+        plumePosition = 0,0,0.3
+        plumeScale = 2.4
+
+        fumePosition = 0,0,0.7
+        fumeScale = 2.6
+
+        blazePosition = 0,0,5
+        blazeScale = 2.4
+}
+```
+
+***
+
+* Methalox_Upper
+
+![](https://i.imgur.com/Ya27bHE.png)![](https://i.imgur.com/mCWQ5vE.png)
+
+```
+PLUME
+{
+        name = Methalox_Upper
+        transformName = thrustTransform
+        localRotation = 0,0,0
+        localPosition = 0,0,0.2
+        fixedScale = 0.8
+        energy = 1
+        speed = 1
+        emissionMult = 0.5
+        alphaMult = 1
+
+        flarePosition = 0,0,0.23
+        flareScale = 0.65
+
+        plumePosition = 0,0,1.2
+        plumeScale = 4
+
+        fumePosition = 0,0,3.5
+        fumeScale = 4.2
+
+        shockPosition = 0,0,3
+        shockScale = 1.06
+}
+```
 ### Other Plumes
 
 * Nuclear_SolidCore_LH2
