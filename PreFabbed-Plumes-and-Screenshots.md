@@ -14,9 +14,11 @@ This page contains a list of the currently available plumes, by the name to call
 * Hypergolic_UpperOrange
 * Hypergolic_UpperRed
 * Hypergolic_UpperWhite
+* Kerolox_LowerAlt
 * Kerolox_LowerBlaze
-* Kerolox_LowerIbis
-* Kerolox_UpperEagle
+* Kerolox_LowerNK33
+* Kerolox_TurboExhaust
+* Kerolox_VernierEagle
 * Nuclear_GasCore_LH2
 * Nuclear_GasCore_Open_LH2
 * Nuclear_SolidCore_LH2
@@ -49,6 +51,9 @@ This page contains a list of the currently available plumes, by the name to call
 * Kerolox-Lower-F1 
 * Kerolox-Upper
 * Kerolox-Vernier
+* Kerolox_LowerBlaze
+* Kerolox_LowerIbis
+* Kerolox_UpperEagle
 * Solid-Lower  
 * Solid-Upper  
 * Solid-Sepmotor  
@@ -613,7 +618,7 @@ A simplified plume for better performance with clustered engines
 * Kerolox_Upper2
 
 ![](https://i.imgur.com/g4Libw1.png)![](https://i.imgur.com/TiAcqre.png)
-A simplified plume for better performance with clustered engines
+
 
 ```
     PLUME
@@ -633,7 +638,6 @@ A simplified plume for better performance with clustered engines
     plumeScale = 1.7
     }
 ```
-
 
 ***
 
@@ -657,6 +661,27 @@ A simplified plume for better performance with clustered engines
     fumePosition = 0,0,0
     fumeScale = 1
 
+    }
+```
+
+***
+
+* Kerolox_VernierEagle
+![](https://i.imgur.com/swMPp5X.png)![](https://i.imgur.com/Ij2oYCj.png)
+
+
+```
+    PLUME
+    {
+    name = Kerolox_VernierEagle
+    transformName = thrustTransform
+    localRotation = 0,0,0
+    localPosition = 0,0,0
+    energy = 1
+    speed = 1
+
+    plumePosition = 0,0,0
+    plumeScale = 1.5
     }
 ```
 
