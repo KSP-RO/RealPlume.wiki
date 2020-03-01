@@ -1,24 +1,26 @@
 # PreFabbed Plumes and Screenshots  
 This page contains a list of the currently available plumes, by the name to call out in your part config.    
-## List of Prefabs 
 
-### New Plumes added since V12.0.0
+## Hydrolox Plumes
 * Cryogenic_Lower_Ablative_CE
 * Cryogenic_LowerSSME_CE
 * Cryogenic_LowerRed_CE
 * Cryogenic_VernierOrange
 * Hydrolox_LowerBlaze
 * Hydrolox_UpperBlue
+## Hypergolic Plumes
 * Hypergolic_LowerOrangeShock
 * Hypergolic_LowerRed
 * Hypergolic_UpperOrange
 * Hypergolic_UpperRed
 * Hypergolic_UpperWhite
+## Kerolox Plumes
 * Kerolox_LowerAlt
 * Kerolox_LowerBlaze
 * Kerolox_LowerNK33
 * Kerolox_TurboExhaust
 * Kerolox_VernierEagle
+## Other Plumes
 * Nuclear_GasCore_LH2
 * Nuclear_GasCore_Open_LH2
 * Nuclear_SolidCore_LH2
@@ -73,12 +75,7 @@ This section contains some preview screenshots and sample configs. Note that ALL
 
 Note that many of the new plumes added in v12.0.0 onwards may have new parameters to control individual plume effects such as ``corePosition`` ``fumePosition`` ``blazeScale`` and so on. Its always a good idea to refer to the sample configs below.
 
-
-
-</p>
-</details>
-
-***
+### Hydrolox Plumes
 
 * Cryogenic_UpperBlue
 A Subtle and thin vacuum Hydrolox plume for vacuum engines like the RL-10.
@@ -349,7 +346,7 @@ A wispy, orange plume, for Hydrolox turbopump exhaust or verniers
 			}
 ```
 
-***
+### Hypergolic Plumes
 
 * Hypergolic_LowerOrangeShock
 
@@ -528,7 +525,7 @@ A Red plume for large hypergolic vacuum engines
     }
 ```
 
-***
+### Kerolox Plumes
 
 * Kerolox_LowerAlt
 
@@ -685,7 +682,7 @@ A simplified plume for better performance with clustered engines
     }
 ```
 
-***
+### Other Plumes
 
 * Nuclear_SolidCore_LH2
 
