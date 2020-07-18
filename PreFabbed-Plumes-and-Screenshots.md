@@ -783,6 +783,30 @@ PLUME
 ```
 ### Other Plumes
 
+* Ammonialox
+
+Ammonia and liquid oxygen plume
+
+```
+        PLUME
+	{
+		name = Ammonialox
+		transformName = thrustTransform
+		localRotation = 0,0,0
+		localPosition = 0,0,0
+		energy = 1
+		speed = 1
+		
+		flarePosition = 0.0, 0.0, 0.9
+		flareScale = 0.6
+		
+		plumePosition = 0.0, 0.0, 1.3
+		plumeScale = 1.25
+	}
+```
+![](https://i.imgur.com/qRJTLUi.png)![](https://i.imgur.com/NPvLX5R.png)
+
+
 * Nuclear_SolidCore_LH2
 
 This is meant for Liquid Hydrogen powered nuclear engines with a solid core. It can be assumed that LiquidFuel engines like the stock NERV are inspired by LH2 nukes so its appropriate to use this for LF fueled nukes.
